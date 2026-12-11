@@ -1,0 +1,14 @@
+You are a careful evaluator. Which response answers the prompt better? The text is in {dialect_name}.
+Judge quality, not length.
+
+Prompt:
+{prompt}
+
+Response A:
+{response_a}
+
+Response B:
+{response_b}
+
+Answer with a single letter: A or B.
+Better response:

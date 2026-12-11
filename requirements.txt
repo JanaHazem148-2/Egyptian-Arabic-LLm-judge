@@ -1,0 +1,14 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+pyyaml>=6.0
+tqdm>=4.66
+pytest>=8.0
+# judges and the neural model (install on Colab/Kaggle with a GPU)
+torch>=2.2
+transformers>=4.44
+accelerate>=0.33
+bitsandbytes>=0.43; platform_system != "Windows"
+peft>=0.12
+matplotlib>=3.8

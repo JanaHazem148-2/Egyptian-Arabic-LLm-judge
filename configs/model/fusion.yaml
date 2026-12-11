@@ -1,0 +1,24 @@
+# Neural fusion scorer (role D). All values here are starting points, tune on dev only.
+seed: 0
+encoder_name: UBC-NLP/MARBERT        # check it is available and its licence; alternatives: CAMeL-Lab/bert-base-arabic-camelbert-mix
+max_length: 256
+trainable_top_layers: 2              # freeze the rest (small data)
+use_judge_features: true
+use_text_encoder: true
+use_consistency_loss: false          # ablation
+consistency_weight: 0.1
+hidden_dim: 128
+dropout: 0.2
+lr: 2.0e-5
+head_lr: 1.0e-3
+weight_decay: 0.01
+epochs: 8
+batch_size: 16
+features_judge: qwen7b
+features_variant: ar
+paths:
+  items: data/processed/items.jsonl
+  labels: data/labels/labels.jsonl
+  split: data/splits/split_v1.json
+  features: results/features.csv
+  out: results/predictions
