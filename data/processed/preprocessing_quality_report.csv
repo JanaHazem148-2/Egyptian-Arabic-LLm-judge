@@ -1,0 +1,8 @@
+﻿metric,value
+raw_records,200
+complete_parallel_prompts,200
+incomplete_prompts,0
+expanded_prompt_tasks,400
+duplicate_prompt_ids,0
+repeated_msa_strings,0
+repeated_egy_strings,0

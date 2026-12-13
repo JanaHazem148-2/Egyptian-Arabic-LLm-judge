@@ -1,0 +1,400 @@
+{"prompt_id": "P001", "pair_id": "P001", "dialect": "msa", "prompt": "ما أهمية تنظيم الوقت في حياة الطالب؟"}
+{"prompt_id": "P001", "pair_id": "P001", "dialect": "egy", "prompt": "إيه أهمية تنظيم الوقت في حياة الطالب؟"}
+{"prompt_id": "P002", "pair_id": "P002", "dialect": "msa", "prompt": "كيف يمكن للطالب الاستعداد للاختبارات بفاعلية؟"}
+{"prompt_id": "P002", "pair_id": "P002", "dialect": "egy", "prompt": "إزاي الطالب يقدر يستعد للامتحانات بشكل فعّال؟"}
+{"prompt_id": "P003", "pair_id": "P003", "dialect": "msa", "prompt": "ما فوائد التعلم الجماعي؟"}
+{"prompt_id": "P003", "pair_id": "P003", "dialect": "egy", "prompt": "إيه فوائد المذاكرة أو التعلّم في مجموعة؟"}
+{"prompt_id": "P004", "pair_id": "P004", "dialect": "msa", "prompt": "كيف تساعد القراءة على تنمية التفكير؟"}
+{"prompt_id": "P004", "pair_id": "P004", "dialect": "egy", "prompt": "إزاي القراءة بتساعد على تنمية التفكير؟"}
+{"prompt_id": "P005", "pair_id": "P005", "dialect": "msa", "prompt": "ما الفرق بين التعلم الذاتي والتعلم التقليدي؟"}
+{"prompt_id": "P005", "pair_id": "P005", "dialect": "egy", "prompt": "إيه الفرق بين إن الواحد يتعلم لوحده والتعلّم التقليدي؟"}
+{"prompt_id": "P006", "pair_id": "P006", "dialect": "msa", "prompt": "كيف يمكن تحسين مهارات الكتابة الأكاديمية؟"}
+{"prompt_id": "P006", "pair_id": "P006", "dialect": "egy", "prompt": "إزاي ممكن نحسّن مهارات الكتابة الأكاديمية؟"}
+{"prompt_id": "P007", "pair_id": "P007", "dialect": "msa", "prompt": "لماذا يُعدّ طرح الأسئلة مهمًا أثناء المحاضرة؟"}
+{"prompt_id": "P007", "pair_id": "P007", "dialect": "egy", "prompt": "ليه مهم إن الطالب يسأل أثناء المحاضرة؟"}
+{"prompt_id": "P008", "pair_id": "P008", "dialect": "msa", "prompt": "ما الطرق المناسبة للتعامل مع صعوبة مادة دراسية؟"}
+{"prompt_id": "P008", "pair_id": "P008", "dialect": "egy", "prompt": "إيه الطرق المناسبة للتعامل مع مادة دراسية صعبة؟"}
+{"prompt_id": "P009", "pair_id": "P009", "dialect": "msa", "prompt": "كيف يؤثر النوم الجيد في التحصيل الدراسي؟"}
+{"prompt_id": "P009", "pair_id": "P009", "dialect": "egy", "prompt": "النوم الكويس بيأثر إزاي على مستوى الطالب في الدراسة؟"}
+{"prompt_id": "P010", "pair_id": "P010", "dialect": "msa", "prompt": "ما دور المعلم في تشجيع التفكير النقدي؟"}
+{"prompt_id": "P010", "pair_id": "P010", "dialect": "egy", "prompt": "إيه دور المدرّس في تشجيع الطلاب إنهم يفكروا بشكل نقدي؟"}
+{"prompt_id": "P011", "pair_id": "P011", "dialect": "msa", "prompt": "كيف يمكن الاستفادة من المكتبات الرقمية؟"}
+{"prompt_id": "P011", "pair_id": "P011", "dialect": "egy", "prompt": "إزاي نقدر نستفيد من المكتبات الرقمية؟"}
+{"prompt_id": "P012", "pair_id": "P012", "dialect": "msa", "prompt": "ما مميزات التعليم عبر الإنترنت؟"}
+{"prompt_id": "P012", "pair_id": "P012", "dialect": "egy", "prompt": "إيه مميزات التعلّم أونلاين؟"}
+{"prompt_id": "P013", "pair_id": "P013", "dialect": "msa", "prompt": "كيف يمكن للطالب الموازنة بين الدراسة والأنشطة؟"}
+{"prompt_id": "P013", "pair_id": "P013", "dialect": "egy", "prompt": "إزاي الطالب يقدر يوازن بين الدراسة والأنشطة؟"}
+{"prompt_id": "P014", "pair_id": "P014", "dialect": "msa", "prompt": "لماذا ينبغي التحقق من مصادر المعلومات قبل استخدامها؟"}
+{"prompt_id": "P014", "pair_id": "P014", "dialect": "egy", "prompt": "ليه لازم نتأكد من مصادر المعلومات قبل ما نستخدمها؟"}
+{"prompt_id": "P015", "pair_id": "P015", "dialect": "msa", "prompt": "ما أثر التغذية الراجعة في تحسين أداء الطالب؟"}
+{"prompt_id": "P015", "pair_id": "P015", "dialect": "egy", "prompt": "إيه تأثير الملاحظات والتقييم على تحسين أداء الطالب؟"}
+{"prompt_id": "P016", "pair_id": "P016", "dialect": "msa", "prompt": "كيف يمكن تشجيع الأطفال على حب القراءة؟"}
+{"prompt_id": "P016", "pair_id": "P016", "dialect": "egy", "prompt": "إزاي نشجّع الأطفال إنهم يحبوا القراءة؟"}
+{"prompt_id": "P017", "pair_id": "P017", "dialect": "msa", "prompt": "ما المهارات التي يحتاجها الطالب للعمل ضمن فريق؟"}
+{"prompt_id": "P017", "pair_id": "P017", "dialect": "egy", "prompt": "إيه المهارات اللي الطالب محتاجها عشان يشتغل ضمن فريق؟"}
+{"prompt_id": "P018", "pair_id": "P018", "dialect": "msa", "prompt": "كيف تساعد الخرائط الذهنية على تنظيم المعلومات؟"}
+{"prompt_id": "P018", "pair_id": "P018", "dialect": "egy", "prompt": "إزاي الخرائط الذهنية بتساعد في ترتيب المعلومات؟"}
+{"prompt_id": "P019", "pair_id": "P019", "dialect": "msa", "prompt": "ما أهمية تعلم اللغات الأجنبية؟"}
+{"prompt_id": "P019", "pair_id": "P019", "dialect": "egy", "prompt": "إيه أهمية تعلّم اللغات الأجنبية؟"}
+{"prompt_id": "P020", "pair_id": "P020", "dialect": "msa", "prompt": "كيف يمكن وضع خطة دراسية واقعية؟"}
+{"prompt_id": "P020", "pair_id": "P020", "dialect": "egy", "prompt": "إزاي نقدر نحط خطة مذاكرة واقعية؟"}
+{"prompt_id": "P021", "pair_id": "P021", "dialect": "msa", "prompt": "كيف يؤثر الذكاء الاصطناعي على سوق العمل؟"}
+{"prompt_id": "P021", "pair_id": "P021", "dialect": "egy", "prompt": "الذكاء الاصطناعي بيأثر إزاي على سوق العمل؟"}
+{"prompt_id": "P022", "pair_id": "P022", "dialect": "msa", "prompt": "ما الفرق بين الذكاء الاصطناعي وتعلم الآلة؟"}
+{"prompt_id": "P022", "pair_id": "P022", "dialect": "egy", "prompt": "إيه الفرق بين الذكاء الاصطناعي وتعلّم الآلة؟"}
+{"prompt_id": "P023", "pair_id": "P023", "dialect": "msa", "prompt": "كيف تحمي كلمات المرور حسابات المستخدمين؟"}
+{"prompt_id": "P023", "pair_id": "P023", "dialect": "egy", "prompt": "إزاي كلمات المرور بتحمي حسابات المستخدمين؟"}
+{"prompt_id": "P024", "pair_id": "P024", "dialect": "msa", "prompt": "ما المخاطر المحتملة لمشاركة المعلومات الشخصية عبر الإنترنت؟"}
+{"prompt_id": "P024", "pair_id": "P024", "dialect": "egy", "prompt": "إيه المخاطر اللي ممكن تحصل لما نشارك معلوماتنا الشخصية على الإنترنت؟"}
+{"prompt_id": "P025", "pair_id": "P025", "dialect": "msa", "prompt": "كيف تساعد الحوسبة السحابية الشركات؟"}
+{"prompt_id": "P025", "pair_id": "P025", "dialect": "egy", "prompt": "إزاي الحوسبة السحابية بتفيد الشركات؟"}
+{"prompt_id": "P026", "pair_id": "P026", "dialect": "msa", "prompt": "ما استخدامات الروبوتات في الحياة اليومية؟"}
+{"prompt_id": "P026", "pair_id": "P026", "dialect": "egy", "prompt": "إيه استخدامات الروبوتات في حياتنا اليومية؟"}
+{"prompt_id": "P027", "pair_id": "P027", "dialect": "msa", "prompt": "كيف يمكن التحقق من صحة خبر منتشر على وسائل التواصل؟"}
+{"prompt_id": "P027", "pair_id": "P027", "dialect": "egy", "prompt": "إزاي نتأكد إن الخبر المنتشر على السوشيال ميديا صحيح؟"}
+{"prompt_id": "P028", "pair_id": "P028", "dialect": "msa", "prompt": "ما المقصود بالخصوصية الرقمية؟"}
+{"prompt_id": "P028", "pair_id": "P028", "dialect": "egy", "prompt": "يعني إيه الخصوصية الرقمية؟"}
+{"prompt_id": "P029", "pair_id": "P029", "dialect": "msa", "prompt": "كيف تؤثر التحديثات البرمجية على أمان الأجهزة؟"}
+{"prompt_id": "P029", "pair_id": "P029", "dialect": "egy", "prompt": "تحديثات البرامج بتأثر إزاي على أمان الأجهزة؟"}
+{"prompt_id": "P030", "pair_id": "P030", "dialect": "msa", "prompt": "ما الفرق بين البرمجيات مفتوحة المصدر والبرمجيات مغلقة المصدر؟"}
+{"prompt_id": "P030", "pair_id": "P030", "dialect": "egy", "prompt": "إيه الفرق بين البرامج مفتوحة المصدر والبرامج مغلقة المصدر؟"}
+{"prompt_id": "P031", "pair_id": "P031", "dialect": "msa", "prompt": "كيف يمكن استخدام الذكاء الاصطناعي لدعم ذوي الإعاقة؟"}
+{"prompt_id": "P031", "pair_id": "P031", "dialect": "egy", "prompt": "إزاي ممكن نستخدم الذكاء الاصطناعي لمساعدة الأشخاص ذوي الإعاقة؟"}
+{"prompt_id": "P032", "pair_id": "P032", "dialect": "msa", "prompt": "ما أهمية النسخ الاحتياطي للملفات؟"}
+{"prompt_id": "P032", "pair_id": "P032", "dialect": "egy", "prompt": "إيه أهمية إننا نعمل نسخة احتياطية من الملفات؟"}
+{"prompt_id": "P033", "pair_id": "P033", "dialect": "msa", "prompt": "كيف تعمل أنظمة التوصية في منصات المشاهدة؟"}
+{"prompt_id": "P033", "pair_id": "P033", "dialect": "egy", "prompt": "أنظمة الترشيحات في منصات المشاهدة بتشتغل إزاي؟"}
+{"prompt_id": "P034", "pair_id": "P034", "dialect": "msa", "prompt": "ما التحديات التي تواجه حماية البيانات؟"}
+{"prompt_id": "P034", "pair_id": "P034", "dialect": "egy", "prompt": "إيه التحديات اللي بتواجه حماية البيانات؟"}
+{"prompt_id": "P035", "pair_id": "P035", "dialect": "msa", "prompt": "كيف يمكن تقليل وقت استخدام الهاتف دون فائدة؟"}
+{"prompt_id": "P035", "pair_id": "P035", "dialect": "egy", "prompt": "إزاي نقلل الوقت اللي بنضيعه على الموبايل من غير فايدة؟"}
+{"prompt_id": "P036", "pair_id": "P036", "dialect": "msa", "prompt": "ما المقصود بالتزييف العميق؟"}
+{"prompt_id": "P036", "pair_id": "P036", "dialect": "egy", "prompt": "يعني إيه التزييف العميق أو الديب فيك؟"}
+{"prompt_id": "P037", "pair_id": "P037", "dialect": "msa", "prompt": "كيف يمكن للتقنية تحسين خدمات النقل؟"}
+{"prompt_id": "P037", "pair_id": "P037", "dialect": "egy", "prompt": "إزاي التكنولوجيا ممكن تحسّن خدمات المواصلات؟"}
+{"prompt_id": "P038", "pair_id": "P038", "dialect": "msa", "prompt": "ما فوائد استخدام المصادقة الثنائية؟"}
+{"prompt_id": "P038", "pair_id": "P038", "dialect": "egy", "prompt": "إيه فوائد استخدام التحقق بخطوتين؟"}
+{"prompt_id": "P039", "pair_id": "P039", "dialect": "msa", "prompt": "كيف تختار جهاز حاسوب مناسبًا لاحتياجاتك؟"}
+{"prompt_id": "P039", "pair_id": "P039", "dialect": "egy", "prompt": "إزاي تختار كمبيوتر يناسب احتياجاتك؟"}
+{"prompt_id": "P040", "pair_id": "P040", "dialect": "msa", "prompt": "ما الجوانب التي ينبغي مراعاتها عند استخدام أدوات الذكاء الاصطناعي؟"}
+{"prompt_id": "P040", "pair_id": "P040", "dialect": "egy", "prompt": "إيه الحاجات اللي لازم ناخد بالنا منها وإحنا بنستخدم أدوات الذكاء الاصطناعي؟"}
+{"prompt_id": "P041", "pair_id": "P041", "dialect": "msa", "prompt": "ما فوائد ممارسة الرياضة بانتظام؟"}
+{"prompt_id": "P041", "pair_id": "P041", "dialect": "egy", "prompt": "إيه فوائد ممارسة الرياضة باستمرار؟"}
+{"prompt_id": "P042", "pair_id": "P042", "dialect": "msa", "prompt": "كيف يؤثر شرب الماء على صحة الجسم؟"}
+{"prompt_id": "P042", "pair_id": "P042", "dialect": "egy", "prompt": "شرب الميه بيأثر إزاي على صحة الجسم؟"}
+{"prompt_id": "P043", "pair_id": "P043", "dialect": "msa", "prompt": "ما أهمية النوم الكافي للإنسان؟"}
+{"prompt_id": "P043", "pair_id": "P043", "dialect": "egy", "prompt": "إيه أهمية إن الواحد ينام عدد ساعات كفاية؟"}
+{"prompt_id": "P044", "pair_id": "P044", "dialect": "msa", "prompt": "كيف يمكن بناء عادات غذائية صحية؟"}
+{"prompt_id": "P044", "pair_id": "P044", "dialect": "egy", "prompt": "إزاي نقدر نكوّن عادات أكل صحية؟"}
+{"prompt_id": "P045", "pair_id": "P045", "dialect": "msa", "prompt": "ما أضرار الإفراط في تناول السكريات؟"}
+{"prompt_id": "P045", "pair_id": "P045", "dialect": "egy", "prompt": "إيه أضرار إننا ناكل سكريات بكميات كبيرة؟"}
+{"prompt_id": "P046", "pair_id": "P046", "dialect": "msa", "prompt": "كيف تساعد تمارين التمدد على تحسين الحركة؟"}
+{"prompt_id": "P046", "pair_id": "P046", "dialect": "egy", "prompt": "إزاي تمارين الإطالة بتساعد الجسم يتحرك بشكل أحسن؟"}
+{"prompt_id": "P047", "pair_id": "P047", "dialect": "msa", "prompt": "ما أهمية غسل اليدين للوقاية من العدوى؟"}
+{"prompt_id": "P047", "pair_id": "P047", "dialect": "egy", "prompt": "ليه غسل الإيدين مهم عشان نمنع العدوى؟"}
+{"prompt_id": "P048", "pair_id": "P048", "dialect": "msa", "prompt": "كيف يمكن التعامل مع التوتر اليومي بطرق صحية؟"}
+{"prompt_id": "P048", "pair_id": "P048", "dialect": "egy", "prompt": "إزاي نتعامل مع ضغط الحياة اليومي بطرق صحية؟"}
+{"prompt_id": "P049", "pair_id": "P049", "dialect": "msa", "prompt": "ما فوائد تناول الخضروات والفواكه؟"}
+{"prompt_id": "P049", "pair_id": "P049", "dialect": "egy", "prompt": "إيه فوائد أكل الخضار والفاكهة؟"}
+{"prompt_id": "P050", "pair_id": "P050", "dialect": "msa", "prompt": "كيف يؤثر التدخين على صحة الإنسان؟"}
+{"prompt_id": "P050", "pair_id": "P050", "dialect": "egy", "prompt": "التدخين بيأثر إزاي على صحة الإنسان؟"}
+{"prompt_id": "P051", "pair_id": "P051", "dialect": "msa", "prompt": "ما أهمية إجراء الفحوصات الطبية الدورية؟"}
+{"prompt_id": "P051", "pair_id": "P051", "dialect": "egy", "prompt": "إيه أهمية إننا نعمل فحوصات طبية بشكل دوري؟"}
+{"prompt_id": "P052", "pair_id": "P052", "dialect": "msa", "prompt": "كيف يمكن تقليل الجلوس لفترات طويلة؟"}
+{"prompt_id": "P052", "pair_id": "P052", "dialect": "egy", "prompt": "إزاي نقلل قعدة الساعات الطويلة من غير حركة؟"}
+{"prompt_id": "P053", "pair_id": "P053", "dialect": "msa", "prompt": "ما دور وجبة الإفطار في النشاط اليومي؟"}
+{"prompt_id": "P053", "pair_id": "P053", "dialect": "egy", "prompt": "إيه دور الفطار في نشاطنا طول اليوم؟"}
+{"prompt_id": "P054", "pair_id": "P054", "dialect": "msa", "prompt": "كيف يمكن الحفاظ على صحة العين عند استخدام الشاشات؟"}
+{"prompt_id": "P054", "pair_id": "P054", "dialect": "egy", "prompt": "إزاي نحافظ على صحة عينينا وإحنا بنستخدم الشاشات؟"}
+{"prompt_id": "P055", "pair_id": "P055", "dialect": "msa", "prompt": "ما فوائد المشي اليومي؟"}
+{"prompt_id": "P055", "pair_id": "P055", "dialect": "egy", "prompt": "إيه فوائد المشي كل يوم؟"}
+{"prompt_id": "P056", "pair_id": "P056", "dialect": "msa", "prompt": "كيف تؤثر العادات اليومية على جودة الحياة؟"}
+{"prompt_id": "P056", "pair_id": "P056", "dialect": "egy", "prompt": "عاداتنا اليومية بتأثر إزاي على جودة حياتنا؟"}
+{"prompt_id": "P057", "pair_id": "P057", "dialect": "msa", "prompt": "ما أهمية التوازن بين العمل والراحة؟"}
+{"prompt_id": "P057", "pair_id": "P057", "dialect": "egy", "prompt": "إيه أهمية إننا نوازن بين الشغل والراحة؟"}
+{"prompt_id": "P058", "pair_id": "P058", "dialect": "msa", "prompt": "كيف يمكن تشجيع كبار السن على ممارسة نشاط بدني مناسب؟"}
+{"prompt_id": "P058", "pair_id": "P058", "dialect": "egy", "prompt": "إزاي نشجّع كبار السن يعملوا نشاط بدني يناسبهم؟"}
+{"prompt_id": "P059", "pair_id": "P059", "dialect": "msa", "prompt": "ما الطرق الآمنة للتعامل مع بقايا الطعام؟"}
+{"prompt_id": "P059", "pair_id": "P059", "dialect": "egy", "prompt": "إيه الطرق الآمنة للتعامل مع بواقي الأكل؟"}
+{"prompt_id": "P060", "pair_id": "P060", "dialect": "msa", "prompt": "لماذا ينبغي استشارة مختص عند استمرار الأعراض الصحية؟"}
+{"prompt_id": "P060", "pair_id": "P060", "dialect": "egy", "prompt": "ليه لازم نستشير متخصص لو الأعراض الصحية فضلت مستمرة؟"}
+{"prompt_id": "P061", "pair_id": "P061", "dialect": "msa", "prompt": "كيف يمكن تنظيم ميزانية المنزل؟"}
+{"prompt_id": "P061", "pair_id": "P061", "dialect": "egy", "prompt": "إزاي نقدر ننظّم ميزانية البيت؟"}
+{"prompt_id": "P062", "pair_id": "P062", "dialect": "msa", "prompt": "ما أفضل طريقة للتعامل مع الخلافات اليومية؟"}
+{"prompt_id": "P062", "pair_id": "P062", "dialect": "egy", "prompt": "إيه أحسن طريقة نتعامل بيها مع الخلافات اليومية؟"}
+{"prompt_id": "P063", "pair_id": "P063", "dialect": "msa", "prompt": "كيف يمكن التخطيط لرحلة قصيرة؟"}
+{"prompt_id": "P063", "pair_id": "P063", "dialect": "egy", "prompt": "إزاي نخطط لرحلة قصيرة؟"}
+{"prompt_id": "P064", "pair_id": "P064", "dialect": "msa", "prompt": "ما أهمية الحفاظ على نظافة الأماكن العامة؟"}
+{"prompt_id": "P064", "pair_id": "P064", "dialect": "egy", "prompt": "إيه أهمية إننا نحافظ على نظافة الأماكن العامة؟"}
+{"prompt_id": "P065", "pair_id": "P065", "dialect": "msa", "prompt": "كيف يمكن تقليل هدر الطعام في المنزل؟"}
+{"prompt_id": "P065", "pair_id": "P065", "dialect": "egy", "prompt": "إزاي نقلل رمي الأكل وإهداره في البيت؟"}
+{"prompt_id": "P066", "pair_id": "P066", "dialect": "msa", "prompt": "ما الخطوات الأساسية لإعداد وجبة متوازنة؟"}
+{"prompt_id": "P066", "pair_id": "P066", "dialect": "egy", "prompt": "إيه الخطوات الأساسية عشان نجهّز وجبة متوازنة؟"}
+{"prompt_id": "P067", "pair_id": "P067", "dialect": "msa", "prompt": "كيف يمكن إدارة المهام المنزلية بين أفراد الأسرة؟"}
+{"prompt_id": "P067", "pair_id": "P067", "dialect": "egy", "prompt": "إزاي نوزّع شغل البيت بين أفراد الأسرة؟"}
+{"prompt_id": "P068", "pair_id": "P068", "dialect": "msa", "prompt": "ما الطرق المناسبة لتوفير المال من المصروف الشهري؟"}
+{"prompt_id": "P068", "pair_id": "P068", "dialect": "egy", "prompt": "إيه الطرق المناسبة عشان نوفر جزء من مصروفنا الشهري؟"}
+{"prompt_id": "P069", "pair_id": "P069", "dialect": "msa", "prompt": "كيف تتصرف عند فقدان شيء مهم خارج المنزل؟"}
+{"prompt_id": "P069", "pair_id": "P069", "dialect": "egy", "prompt": "تتصرف إزاي لو ضاع منك شيء مهم وإنت برّه البيت؟"}
+{"prompt_id": "P070", "pair_id": "P070", "dialect": "msa", "prompt": "ما أهمية الالتزام بالمواعيد؟"}
+{"prompt_id": "P070", "pair_id": "P070", "dialect": "egy", "prompt": "إيه أهمية الالتزام بالمواعيد؟"}
+{"prompt_id": "P071", "pair_id": "P071", "dialect": "msa", "prompt": "كيف يمكن اختيار هدية مناسبة لشخص ما؟"}
+{"prompt_id": "P071", "pair_id": "P071", "dialect": "egy", "prompt": "إزاي نختار هدية مناسبة لشخص؟"}
+{"prompt_id": "P072", "pair_id": "P072", "dialect": "msa", "prompt": "ما الطرق التي تساعد على تقليل الفوضى في المنزل؟"}
+{"prompt_id": "P072", "pair_id": "P072", "dialect": "egy", "prompt": "إيه الطرق اللي بتساعدنا نقلل الكركبة في البيت؟"}
+{"prompt_id": "P073", "pair_id": "P073", "dialect": "msa", "prompt": "كيف يمكن الاستعداد ليوم مزدحم؟"}
+{"prompt_id": "P073", "pair_id": "P073", "dialect": "egy", "prompt": "إزاي نجهّز نفسنا ليوم مليان مشاوير ومهام؟"}
+{"prompt_id": "P074", "pair_id": "P074", "dialect": "msa", "prompt": "ما أهمية التواصل الواضح بين أفراد الأسرة؟"}
+{"prompt_id": "P074", "pair_id": "P074", "dialect": "egy", "prompt": "إيه أهمية إن أفراد الأسرة يتكلموا مع بعض بوضوح؟"}
+{"prompt_id": "P075", "pair_id": "P075", "dialect": "msa", "prompt": "كيف يمكن التعامل مع تأخر وسائل المواصلات؟"}
+{"prompt_id": "P075", "pair_id": "P075", "dialect": "egy", "prompt": "إزاي نتصرف لو المواصلات اتأخرت؟"}
+{"prompt_id": "P076", "pair_id": "P076", "dialect": "msa", "prompt": "ما العوامل التي ينبغي مراعاتها قبل استئجار منزل؟"}
+{"prompt_id": "P076", "pair_id": "P076", "dialect": "egy", "prompt": "إيه الحاجات اللي لازم نفكر فيها قبل ما نأجر شقة؟"}
+{"prompt_id": "P077", "pair_id": "P077", "dialect": "msa", "prompt": "كيف يمكن المحافظة على الأجهزة المنزلية؟"}
+{"prompt_id": "P077", "pair_id": "P077", "dialect": "egy", "prompt": "إزاي نحافظ على الأجهزة اللي في البيت؟"}
+{"prompt_id": "P078", "pair_id": "P078", "dialect": "msa", "prompt": "ما فوائد إعداد قائمة للمشتريات قبل الذهاب إلى المتجر؟"}
+{"prompt_id": "P078", "pair_id": "P078", "dialect": "egy", "prompt": "إيه فوائد إننا نكتب قائمة بالمشتريات قبل ما نروح السوق؟"}
+{"prompt_id": "P079", "pair_id": "P079", "dialect": "msa", "prompt": "كيف يمكن التصرف عند حدوث انقطاع مفاجئ للكهرباء؟"}
+{"prompt_id": "P079", "pair_id": "P079", "dialect": "egy", "prompt": "نتصرف إزاي لو الكهربا قطعت فجأة؟"}
+{"prompt_id": "P080", "pair_id": "P080", "dialect": "msa", "prompt": "ما الطرق التي تساعد على بناء عادة يومية جديدة؟"}
+{"prompt_id": "P080", "pair_id": "P080", "dialect": "egy", "prompt": "إيه الطرق اللي تساعدنا نكتسب عادة يومية جديدة؟"}
+{"prompt_id": "P081", "pair_id": "P081", "dialect": "msa", "prompt": "ما الفرق بين الطقس والمناخ؟"}
+{"prompt_id": "P081", "pair_id": "P081", "dialect": "egy", "prompt": "إيه الفرق بين الطقس والمناخ؟"}
+{"prompt_id": "P082", "pair_id": "P082", "dialect": "msa", "prompt": "لماذا تتغير الفصول خلال السنة؟"}
+{"prompt_id": "P082", "pair_id": "P082", "dialect": "egy", "prompt": "ليه فصول السنة بتتغير؟"}
+{"prompt_id": "P083", "pair_id": "P083", "dialect": "msa", "prompt": "كيف تتكون الأمطار؟"}
+{"prompt_id": "P083", "pair_id": "P083", "dialect": "egy", "prompt": "المطر بيتكوّن إزاي؟"}
+{"prompt_id": "P084", "pair_id": "P084", "dialect": "msa", "prompt": "ما أهمية نهر النيل لمصر؟"}
+{"prompt_id": "P084", "pair_id": "P084", "dialect": "egy", "prompt": "إيه أهمية نهر النيل لمصر؟"}
+{"prompt_id": "P085", "pair_id": "P085", "dialect": "msa", "prompt": "كيف تعمل البوصلة؟"}
+{"prompt_id": "P085", "pair_id": "P085", "dialect": "egy", "prompt": "البوصلة بتشتغل إزاي؟"}
+{"prompt_id": "P086", "pair_id": "P086", "dialect": "msa", "prompt": "ما أسباب اختلاف المناطق الزمنية حول العالم؟"}
+{"prompt_id": "P086", "pair_id": "P086", "dialect": "egy", "prompt": "إيه أسباب اختلاف التوقيت من بلد للتانية؟"}
+{"prompt_id": "P087", "pair_id": "P087", "dialect": "msa", "prompt": "لماذا تطفو بعض الأجسام على سطح الماء؟"}
+{"prompt_id": "P087", "pair_id": "P087", "dialect": "egy", "prompt": "ليه في حاجات بتطفو على سطح الميه؟"}
+{"prompt_id": "P088", "pair_id": "P088", "dialect": "msa", "prompt": "كيف تتكون قوس قزح؟"}
+{"prompt_id": "P088", "pair_id": "P088", "dialect": "egy", "prompt": "قوس قزح بيتكوّن إزاي؟"}
+{"prompt_id": "P089", "pair_id": "P089", "dialect": "msa", "prompt": "ما وظيفة القلب في جسم الإنسان؟"}
+{"prompt_id": "P089", "pair_id": "P089", "dialect": "egy", "prompt": "إيه وظيفة القلب في جسم الإنسان؟"}
+{"prompt_id": "P090", "pair_id": "P090", "dialect": "msa", "prompt": "كيف تنتقل الأصوات من مصدرها إلى الأذن؟"}
+{"prompt_id": "P090", "pair_id": "P090", "dialect": "egy", "prompt": "الصوت بينتقل إزاي من مصدره لحد الأذن؟"}
+{"prompt_id": "P091", "pair_id": "P091", "dialect": "msa", "prompt": "ما الفرق بين الكواكب والنجوم؟"}
+{"prompt_id": "P091", "pair_id": "P091", "dialect": "egy", "prompt": "إيه الفرق بين الكواكب والنجوم؟"}
+{"prompt_id": "P092", "pair_id": "P092", "dialect": "msa", "prompt": "لماذا تُعدّ الشمس مصدرًا أساسيًا للطاقة على الأرض؟"}
+{"prompt_id": "P092", "pair_id": "P092", "dialect": "egy", "prompt": "ليه الشمس مصدر أساسي للطاقة على الأرض؟"}
+{"prompt_id": "P093", "pair_id": "P093", "dialect": "msa", "prompt": "كيف تساعد الخرائط على فهم المواقع الجغرافية؟"}
+{"prompt_id": "P093", "pair_id": "P093", "dialect": "egy", "prompt": "إزاي الخرائط بتساعدنا نفهم الأماكن ومواقعها؟"}
+{"prompt_id": "P094", "pair_id": "P094", "dialect": "msa", "prompt": "ما أهمية المتاحف في الحفاظ على التراث؟"}
+{"prompt_id": "P094", "pair_id": "P094", "dialect": "egy", "prompt": "إيه أهمية المتاحف في الحفاظ على التراث؟"}
+{"prompt_id": "P095", "pair_id": "P095", "dialect": "msa", "prompt": "كيف تؤثر اللغة في نقل الثقافة بين الأجيال؟"}
+{"prompt_id": "P095", "pair_id": "P095", "dialect": "egy", "prompt": "اللغة بتأثر إزاي في نقل الثقافة من جيل للتاني؟"}
+{"prompt_id": "P096", "pair_id": "P096", "dialect": "msa", "prompt": "ما المقصود بالتنوع البيولوجي؟"}
+{"prompt_id": "P096", "pair_id": "P096", "dialect": "egy", "prompt": "يعني إيه التنوع البيولوجي؟"}
+{"prompt_id": "P097", "pair_id": "P097", "dialect": "msa", "prompt": "لماذا تختلف العملات بين الدول؟"}
+{"prompt_id": "P097", "pair_id": "P097", "dialect": "egy", "prompt": "ليه كل دولة ليها عملة مختلفة؟"}
+{"prompt_id": "P098", "pair_id": "P098", "dialect": "msa", "prompt": "كيف يتم قياس درجة الحرارة؟"}
+{"prompt_id": "P098", "pair_id": "P098", "dialect": "egy", "prompt": "إزاي بنقيس درجة الحرارة؟"}
+{"prompt_id": "P099", "pair_id": "P099", "dialect": "msa", "prompt": "ما دور الأقمار الصناعية في حياتنا؟"}
+{"prompt_id": "P099", "pair_id": "P099", "dialect": "egy", "prompt": "إيه دور الأقمار الصناعية في حياتنا؟"}
+{"prompt_id": "P100", "pair_id": "P100", "dialect": "msa", "prompt": "كيف يمكن التمييز بين الحقيقة والرأي؟"}
+{"prompt_id": "P100", "pair_id": "P100", "dialect": "egy", "prompt": "إزاي نفرّق بين الحقيقة والرأي؟"}
+{"prompt_id": "P101", "pair_id": "P101", "dialect": "msa", "prompt": "ما الفرق بين الكتلة والوزن؟"}
+{"prompt_id": "P101", "pair_id": "P101", "dialect": "egy", "prompt": "إيه الفرق بين الكتلة والوزن؟"}
+{"prompt_id": "P102", "pair_id": "P102", "dialect": "msa", "prompt": "كيف تحدث عملية البناء الضوئي؟"}
+{"prompt_id": "P102", "pair_id": "P102", "dialect": "egy", "prompt": "عملية البناء الضوئي بتحصل إزاي؟"}
+{"prompt_id": "P103", "pair_id": "P103", "dialect": "msa", "prompt": "لماذا تحتاج الكائنات الحية إلى الطاقة؟"}
+{"prompt_id": "P103", "pair_id": "P103", "dialect": "egy", "prompt": "ليه الكائنات الحية محتاجة طاقة؟"}
+{"prompt_id": "P104", "pair_id": "P104", "dialect": "msa", "prompt": "كيف تنتقل الحرارة بين الأجسام؟"}
+{"prompt_id": "P104", "pair_id": "P104", "dialect": "egy", "prompt": "الحرارة بتنتقل إزاي بين الأجسام؟"}
+{"prompt_id": "P105", "pair_id": "P105", "dialect": "msa", "prompt": "ما وظيفة الحمض النووي في الخلايا؟"}
+{"prompt_id": "P105", "pair_id": "P105", "dialect": "egy", "prompt": "إيه وظيفة الحمض النووي جوه الخلايا؟"}
+{"prompt_id": "P106", "pair_id": "P106", "dialect": "msa", "prompt": "كيف تتكون الصخور الرسوبية؟"}
+{"prompt_id": "P106", "pair_id": "P106", "dialect": "egy", "prompt": "الصخور الرسوبية بتتكوّن إزاي؟"}
+{"prompt_id": "P107", "pair_id": "P107", "dialect": "msa", "prompt": "ما الفرق بين التفاعل الفيزيائي والتفاعل الكيميائي؟"}
+{"prompt_id": "P107", "pair_id": "P107", "dialect": "egy", "prompt": "إيه الفرق بين التغير الفيزيائي والتفاعل الكيميائي؟"}
+{"prompt_id": "P108", "pair_id": "P108", "dialect": "msa", "prompt": "كيف تؤثر الجاذبية على حركة الأجسام؟"}
+{"prompt_id": "P108", "pair_id": "P108", "dialect": "egy", "prompt": "الجاذبية بتأثر إزاي على حركة الأجسام؟"}
+{"prompt_id": "P109", "pair_id": "P109", "dialect": "msa", "prompt": "ما أهمية الكائنات الدقيقة في البيئة؟"}
+{"prompt_id": "P109", "pair_id": "P109", "dialect": "egy", "prompt": "إيه أهمية الكائنات الدقيقة في البيئة؟"}
+{"prompt_id": "P110", "pair_id": "P110", "dialect": "msa", "prompt": "كيف تعمل البطارية على إنتاج الكهرباء؟"}
+{"prompt_id": "P110", "pair_id": "P110", "dialect": "egy", "prompt": "البطارية بتنتج كهربا إزاي؟"}
+{"prompt_id": "P111", "pair_id": "P111", "dialect": "msa", "prompt": "ما أسباب حدوث الزلازل؟"}
+{"prompt_id": "P111", "pair_id": "P111", "dialect": "egy", "prompt": "إيه أسباب حدوث الزلازل؟"}
+{"prompt_id": "P112", "pair_id": "P112", "dialect": "msa", "prompt": "كيف تساعد اللقاحات جهاز المناعة؟"}
+{"prompt_id": "P112", "pair_id": "P112", "dialect": "egy", "prompt": "إزاي اللقاحات بتساعد جهاز المناعة؟"}
+{"prompt_id": "P113", "pair_id": "P113", "dialect": "msa", "prompt": "ما الفرق بين الطاقة المتجددة وغير المتجددة؟"}
+{"prompt_id": "P113", "pair_id": "P113", "dialect": "egy", "prompt": "إيه الفرق بين الطاقة المتجددة والطاقة غير المتجددة؟"}
+{"prompt_id": "P114", "pair_id": "P114", "dialect": "msa", "prompt": "كيف تتكيف النباتات مع البيئات الجافة؟"}
+{"prompt_id": "P114", "pair_id": "P114", "dialect": "egy", "prompt": "النباتات بتتأقلم إزاي مع البيئات الجافة؟"}
+{"prompt_id": "P115", "pair_id": "P115", "dialect": "msa", "prompt": "ما المقصود بالسلسلة الغذائية؟"}
+{"prompt_id": "P115", "pair_id": "P115", "dialect": "egy", "prompt": "يعني إيه السلسلة الغذائية؟"}
+{"prompt_id": "P116", "pair_id": "P116", "dialect": "msa", "prompt": "كيف يؤثر الضغط في درجة غليان الماء؟"}
+{"prompt_id": "P116", "pair_id": "P116", "dialect": "egy", "prompt": "الضغط بيأثر إزاي على درجة غليان الميه؟"}
+{"prompt_id": "P117", "pair_id": "P117", "dialect": "msa", "prompt": "ما دور الإنزيمات في جسم الإنسان؟"}
+{"prompt_id": "P117", "pair_id": "P117", "dialect": "egy", "prompt": "إيه دور الإنزيمات في جسم الإنسان؟"}
+{"prompt_id": "P118", "pair_id": "P118", "dialect": "msa", "prompt": "كيف تتكون السحب في الغلاف الجوي؟"}
+{"prompt_id": "P118", "pair_id": "P118", "dialect": "egy", "prompt": "السحب بتتكوّن إزاي في الجو؟"}
+{"prompt_id": "P119", "pair_id": "P119", "dialect": "msa", "prompt": "ما الفرق بين الخلية النباتية والخلية الحيوانية؟"}
+{"prompt_id": "P119", "pair_id": "P119", "dialect": "egy", "prompt": "إيه الفرق بين الخلية النباتية والخلية الحيوانية؟"}
+{"prompt_id": "P120", "pair_id": "P120", "dialect": "msa", "prompt": "كيف يمكن اختبار فرضية علمية بطريقة منظمة؟"}
+{"prompt_id": "P120", "pair_id": "P120", "dialect": "egy", "prompt": "إزاي نقدر نختبر فرضية علمية بطريقة منظمة؟"}
+{"prompt_id": "P121", "pair_id": "P121", "dialect": "msa", "prompt": "كيف يمكن الحد من التنمر في المدارس؟"}
+{"prompt_id": "P121", "pair_id": "P121", "dialect": "egy", "prompt": "إزاي نقدر نقلل التنمر في المدارس؟"}
+{"prompt_id": "P122", "pair_id": "P122", "dialect": "msa", "prompt": "ما أثر التطوع في تماسك المجتمع؟"}
+{"prompt_id": "P122", "pair_id": "P122", "dialect": "egy", "prompt": "إيه تأثير التطوع على ترابط المجتمع؟"}
+{"prompt_id": "P123", "pair_id": "P123", "dialect": "msa", "prompt": "كيف تؤثر وسائل التواصل الاجتماعي على العلاقات الأسرية؟"}
+{"prompt_id": "P123", "pair_id": "P123", "dialect": "egy", "prompt": "السوشيال ميديا بتأثر إزاي على العلاقات داخل الأسرة؟"}
+{"prompt_id": "P124", "pair_id": "P124", "dialect": "msa", "prompt": "ما أهمية إتاحة فرص التعليم للجميع؟"}
+{"prompt_id": "P124", "pair_id": "P124", "dialect": "egy", "prompt": "إيه أهمية إن فرص التعليم تكون متاحة لكل الناس؟"}
+{"prompt_id": "P125", "pair_id": "P125", "dialect": "msa", "prompt": "كيف يمكن دعم الأشخاص ذوي الإعاقة في المجتمع؟"}
+{"prompt_id": "P125", "pair_id": "P125", "dialect": "egy", "prompt": "إزاي المجتمع يقدر يدعم الأشخاص ذوي الإعاقة؟"}
+{"prompt_id": "P126", "pair_id": "P126", "dialect": "msa", "prompt": "ما أسباب انتشار الشائعات في المجتمع؟"}
+{"prompt_id": "P126", "pair_id": "P126", "dialect": "egy", "prompt": "إيه أسباب انتشار الإشاعات بين الناس؟"}
+{"prompt_id": "P127", "pair_id": "P127", "dialect": "msa", "prompt": "كيف يمكن تشجيع الشباب على المشاركة المجتمعية؟"}
+{"prompt_id": "P127", "pair_id": "P127", "dialect": "egy", "prompt": "إزاي نشجّع الشباب يشاركوا في خدمة المجتمع؟"}
+{"prompt_id": "P128", "pair_id": "P128", "dialect": "msa", "prompt": "ما أثر الفقر على فرص التعليم؟"}
+{"prompt_id": "P128", "pair_id": "P128", "dialect": "egy", "prompt": "الفقر بيأثر إزاي على فرص التعليم؟"}
+{"prompt_id": "P129", "pair_id": "P129", "dialect": "msa", "prompt": "كيف يمكن تعزيز احترام الاختلاف بين الناس؟"}
+{"prompt_id": "P129", "pair_id": "P129", "dialect": "egy", "prompt": "إزاي نقدر نعزّز احترام الاختلاف بين الناس؟"}
+{"prompt_id": "P130", "pair_id": "P130", "dialect": "msa", "prompt": "ما أهمية حماية حقوق الطفل؟"}
+{"prompt_id": "P130", "pair_id": "P130", "dialect": "egy", "prompt": "إيه أهمية حماية حقوق الطفل؟"}
+{"prompt_id": "P131", "pair_id": "P131", "dialect": "msa", "prompt": "كيف يمكن الحد من إهدار المياه في المجتمع؟"}
+{"prompt_id": "P131", "pair_id": "P131", "dialect": "egy", "prompt": "إزاي نقلل إهدار الميه في المجتمع؟"}
+{"prompt_id": "P132", "pair_id": "P132", "dialect": "msa", "prompt": "ما دور الأسرة في تنمية المسؤولية لدى الأطفال؟"}
+{"prompt_id": "P132", "pair_id": "P132", "dialect": "egy", "prompt": "إيه دور الأسرة في إنها تعلّم الأطفال المسؤولية؟"}
+{"prompt_id": "P133", "pair_id": "P133", "dialect": "msa", "prompt": "كيف تؤثر البطالة على الأفراد والمجتمع؟"}
+{"prompt_id": "P133", "pair_id": "P133", "dialect": "egy", "prompt": "البطالة بتأثر إزاي على الأفراد والمجتمع؟"}
+{"prompt_id": "P134", "pair_id": "P134", "dialect": "msa", "prompt": "ما الطرق التي تساعد على نشر الوعي المروري؟"}
+{"prompt_id": "P134", "pair_id": "P134", "dialect": "egy", "prompt": "إيه الطرق اللي تساعد على نشر الوعي بقواعد المرور؟"}
+{"prompt_id": "P135", "pair_id": "P135", "dialect": "msa", "prompt": "كيف يمكن التعامل مع الاختلاف في الآراء دون إساءة؟"}
+{"prompt_id": "P135", "pair_id": "P135", "dialect": "egy", "prompt": "إزاي نتعامل مع اختلاف الآراء من غير ما نسيء لبعض؟"}
+{"prompt_id": "P136", "pair_id": "P136", "dialect": "msa", "prompt": "ما أهمية مشاركة المرأة في سوق العمل؟"}
+{"prompt_id": "P136", "pair_id": "P136", "dialect": "egy", "prompt": "إيه أهمية مشاركة المرأة في سوق الشغل؟"}
+{"prompt_id": "P137", "pair_id": "P137", "dialect": "msa", "prompt": "كيف يمكن حماية الأطفال من مخاطر الإنترنت؟"}
+{"prompt_id": "P137", "pair_id": "P137", "dialect": "egy", "prompt": "إزاي نحمي الأطفال من مخاطر الإنترنت؟"}
+{"prompt_id": "P138", "pair_id": "P138", "dialect": "msa", "prompt": "ما أثر العمل التطوعي على مهارات الشباب؟"}
+{"prompt_id": "P138", "pair_id": "P138", "dialect": "egy", "prompt": "التطوع بيأثر إزاي على مهارات الشباب؟"}
+{"prompt_id": "P139", "pair_id": "P139", "dialect": "msa", "prompt": "كيف يمكن تحسين الوصول إلى الخدمات العامة؟"}
+{"prompt_id": "P139", "pair_id": "P139", "dialect": "egy", "prompt": "إزاي نقدر نسهّل وصول الناس للخدمات العامة؟"}
+{"prompt_id": "P140", "pair_id": "P140", "dialect": "msa", "prompt": "ما أهمية الحوار في حل المشكلات المجتمعية؟"}
+{"prompt_id": "P140", "pair_id": "P140", "dialect": "egy", "prompt": "إيه أهمية الحوار في حل مشاكل المجتمع؟"}
+{"prompt_id": "P141", "pair_id": "P141", "dialect": "msa", "prompt": "كيف يمكن الاستعداد لمقابلة عمل ناجحة؟"}
+{"prompt_id": "P141", "pair_id": "P141", "dialect": "egy", "prompt": "إزاي نقدر نستعد لمقابلة شغل ناجحة؟"}
+{"prompt_id": "P142", "pair_id": "P142", "dialect": "msa", "prompt": "ما أهمية العمل الجماعي داخل المؤسسات؟"}
+{"prompt_id": "P142", "pair_id": "P142", "dialect": "egy", "prompt": "إيه أهمية الشغل الجماعي جوه المؤسسات؟"}
+{"prompt_id": "P143", "pair_id": "P143", "dialect": "msa", "prompt": "كيف يمكن التعامل مع عميل غير راضٍ عن الخدمة؟"}
+{"prompt_id": "P143", "pair_id": "P143", "dialect": "egy", "prompt": "إزاي نتعامل مع عميل مش راضي عن الخدمة؟"}
+{"prompt_id": "P144", "pair_id": "P144", "dialect": "msa", "prompt": "ما الفرق بين رائد الأعمال وصاحب المشروع التقليدي؟"}
+{"prompt_id": "P144", "pair_id": "P144", "dialect": "egy", "prompt": "إيه الفرق بين رائد الأعمال وصاحب مشروع تقليدي؟"}
+{"prompt_id": "P145", "pair_id": "P145", "dialect": "msa", "prompt": "كيف يمكن تحديد الجمهور المستهدف لمنتج جديد؟"}
+{"prompt_id": "P145", "pair_id": "P145", "dialect": "egy", "prompt": "إزاي نحدد الجمهور المستهدف لمنتج جديد؟"}
+{"prompt_id": "P146", "pair_id": "P146", "dialect": "msa", "prompt": "ما أهمية وضع خطة عمل قبل بدء مشروع؟"}
+{"prompt_id": "P146", "pair_id": "P146", "dialect": "egy", "prompt": "إيه أهمية إننا نحط خطة عمل قبل ما نبدأ مشروع؟"}
+{"prompt_id": "P147", "pair_id": "P147", "dialect": "msa", "prompt": "كيف يمكن تحسين خدمة العملاء؟"}
+{"prompt_id": "P147", "pair_id": "P147", "dialect": "egy", "prompt": "إزاي نقدر نحسّن خدمة العملاء؟"}
+{"prompt_id": "P148", "pair_id": "P148", "dialect": "msa", "prompt": "ما العوامل التي تؤثر في تسعير المنتجات؟"}
+{"prompt_id": "P148", "pair_id": "P148", "dialect": "egy", "prompt": "إيه العوامل اللي بتأثر على تحديد أسعار المنتجات؟"}
+{"prompt_id": "P149", "pair_id": "P149", "dialect": "msa", "prompt": "كيف يمكن إدارة الوقت أثناء العمل عن بُعد؟"}
+{"prompt_id": "P149", "pair_id": "P149", "dialect": "egy", "prompt": "إزاي ننظّم وقتنا وإحنا شغالين من البيت؟"}
+{"prompt_id": "P150", "pair_id": "P150", "dialect": "msa", "prompt": "ما أهمية التغذية الراجعة في بيئة العمل؟"}
+{"prompt_id": "P150", "pair_id": "P150", "dialect": "egy", "prompt": "إيه أهمية الملاحظات والتقييم في بيئة الشغل؟"}
+{"prompt_id": "P151", "pair_id": "P151", "dialect": "msa", "prompt": "كيف يمكن حل الخلافات بين زملاء العمل؟"}
+{"prompt_id": "P151", "pair_id": "P151", "dialect": "egy", "prompt": "إزاي نحل الخلافات بين زمايل الشغل؟"}
+{"prompt_id": "P152", "pair_id": "P152", "dialect": "msa", "prompt": "ما الخطوات الأساسية لبناء علامة تجارية؟"}
+{"prompt_id": "P152", "pair_id": "P152", "dialect": "egy", "prompt": "إيه الخطوات الأساسية عشان نبني علامة تجارية؟"}
+{"prompt_id": "P153", "pair_id": "P153", "dialect": "msa", "prompt": "كيف يمكن قياس رضا العملاء؟"}
+{"prompt_id": "P153", "pair_id": "P153", "dialect": "egy", "prompt": "إزاي نقدر نقيس رضا العملاء؟"}
+{"prompt_id": "P154", "pair_id": "P154", "dialect": "msa", "prompt": "ما فوائد تنويع مصادر الدخل للمشروع؟"}
+{"prompt_id": "P154", "pair_id": "P154", "dialect": "egy", "prompt": "إيه فوائد إن المشروع يكون ليه أكتر من مصدر دخل؟"}
+{"prompt_id": "P155", "pair_id": "P155", "dialect": "msa", "prompt": "كيف يمكن كتابة سيرة ذاتية واضحة؟"}
+{"prompt_id": "P155", "pair_id": "P155", "dialect": "egy", "prompt": "إزاي نكتب سيرة ذاتية واضحة؟"}
+{"prompt_id": "P156", "pair_id": "P156", "dialect": "msa", "prompt": "ما أهمية تحديد أهداف قابلة للقياس في العمل؟"}
+{"prompt_id": "P156", "pair_id": "P156", "dialect": "egy", "prompt": "إيه أهمية إننا نحط أهداف للشغل نقدر نقيسها؟"}
+{"prompt_id": "P157", "pair_id": "P157", "dialect": "msa", "prompt": "كيف يمكن الترويج لمشروع صغير بميزانية محدودة؟"}
+{"prompt_id": "P157", "pair_id": "P157", "dialect": "egy", "prompt": "إزاي نسوّق لمشروع صغير بميزانية محدودة؟"}
+{"prompt_id": "P158", "pair_id": "P158", "dialect": "msa", "prompt": "ما المخاطر التي ينبغي دراستها قبل الاستثمار في مشروع؟"}
+{"prompt_id": "P158", "pair_id": "P158", "dialect": "egy", "prompt": "إيه المخاطر اللي لازم ندرسها قبل ما نستثمر في مشروع؟"}
+{"prompt_id": "P159", "pair_id": "P159", "dialect": "msa", "prompt": "كيف يمكن الحفاظ على تحفيز فريق العمل؟"}
+{"prompt_id": "P159", "pair_id": "P159", "dialect": "egy", "prompt": "إزاي نحافظ على حماس فريق الشغل؟"}
+{"prompt_id": "P160", "pair_id": "P160", "dialect": "msa", "prompt": "ما الفرق بين الإيرادات والأرباح؟"}
+{"prompt_id": "P160", "pair_id": "P160", "dialect": "egy", "prompt": "إيه الفرق بين الإيرادات والأرباح؟"}
+{"prompt_id": "P161", "pair_id": "P161", "dialect": "msa", "prompt": "ما أسباب تلوث الهواء في المدن؟"}
+{"prompt_id": "P161", "pair_id": "P161", "dialect": "egy", "prompt": "إيه أسباب تلوث الهوا في المدن؟"}
+{"prompt_id": "P162", "pair_id": "P162", "dialect": "msa", "prompt": "كيف يمكن تقليل استخدام البلاستيك؟"}
+{"prompt_id": "P162", "pair_id": "P162", "dialect": "egy", "prompt": "إزاي نقلل استخدام البلاستيك؟"}
+{"prompt_id": "P163", "pair_id": "P163", "dialect": "msa", "prompt": "ما أهمية إعادة تدوير المخلفات؟"}
+{"prompt_id": "P163", "pair_id": "P163", "dialect": "egy", "prompt": "إيه أهمية إعادة تدوير المخلفات؟"}
+{"prompt_id": "P164", "pair_id": "P164", "dialect": "msa", "prompt": "كيف يؤثر قطع الأشجار على البيئة؟"}
+{"prompt_id": "P164", "pair_id": "P164", "dialect": "egy", "prompt": "قطع الشجر بيأثر إزاي على البيئة؟"}
+{"prompt_id": "P165", "pair_id": "P165", "dialect": "msa", "prompt": "ما الطرق التي تساعد على ترشيد استهلاك المياه؟"}
+{"prompt_id": "P165", "pair_id": "P165", "dialect": "egy", "prompt": "إيه الطرق اللي تساعدنا نوفر في استهلاك الميه؟"}
+{"prompt_id": "P166", "pair_id": "P166", "dialect": "msa", "prompt": "كيف تؤثر زيادة درجات الحرارة على الحياة البرية؟"}
+{"prompt_id": "P166", "pair_id": "P166", "dialect": "egy", "prompt": "ارتفاع درجات الحرارة بيأثر إزاي على الحيوانات البرية؟"}
+{"prompt_id": "P167", "pair_id": "P167", "dialect": "msa", "prompt": "ما فوائد استخدام وسائل النقل العامة للبيئة؟"}
+{"prompt_id": "P167", "pair_id": "P167", "dialect": "egy", "prompt": "إيه فوائد استخدام المواصلات العامة للبيئة؟"}
+{"prompt_id": "P168", "pair_id": "P168", "dialect": "msa", "prompt": "كيف يمكن حماية الشواطئ من التلوث؟"}
+{"prompt_id": "P168", "pair_id": "P168", "dialect": "egy", "prompt": "إزاي نقدر نحمي الشواطئ من التلوث؟"}
+{"prompt_id": "P169", "pair_id": "P169", "dialect": "msa", "prompt": "ما أهمية الحفاظ على التنوع الحيوي؟"}
+{"prompt_id": "P169", "pair_id": "P169", "dialect": "egy", "prompt": "إيه أهمية الحفاظ على التنوع الحيوي؟"}
+{"prompt_id": "P170", "pair_id": "P170", "dialect": "msa", "prompt": "كيف تساهم الطاقة الشمسية في تقليل الانبعاثات؟"}
+{"prompt_id": "P170", "pair_id": "P170", "dialect": "egy", "prompt": "إزاي الطاقة الشمسية بتساعد في تقليل الانبعاثات؟"}
+{"prompt_id": "P171", "pair_id": "P171", "dialect": "msa", "prompt": "ما أسباب التصحر؟"}
+{"prompt_id": "P171", "pair_id": "P171", "dialect": "egy", "prompt": "إيه أسباب التصحر؟"}
+{"prompt_id": "P172", "pair_id": "P172", "dialect": "msa", "prompt": "كيف يمكن للمدارس نشر الوعي البيئي؟"}
+{"prompt_id": "P172", "pair_id": "P172", "dialect": "egy", "prompt": "إزاي المدارس تقدر تنشر الوعي البيئي؟"}
+{"prompt_id": "P173", "pair_id": "P173", "dialect": "msa", "prompt": "ما أثر التخلص غير الآمن من البطاريات؟"}
+{"prompt_id": "P173", "pair_id": "P173", "dialect": "egy", "prompt": "إيه أضرار التخلص من البطاريات بطريقة غير آمنة؟"}
+{"prompt_id": "P174", "pair_id": "P174", "dialect": "msa", "prompt": "كيف تؤثر المباني الخضراء على استهلاك الطاقة؟"}
+{"prompt_id": "P174", "pair_id": "P174", "dialect": "egy", "prompt": "المباني الخضراء بتأثر إزاي على استهلاك الطاقة؟"}
+{"prompt_id": "P175", "pair_id": "P175", "dialect": "msa", "prompt": "ما الطرق المناسبة للتعامل مع النفايات الإلكترونية؟"}
+{"prompt_id": "P175", "pair_id": "P175", "dialect": "egy", "prompt": "إيه الطرق المناسبة للتعامل مع المخلفات الإلكترونية؟"}
+{"prompt_id": "P176", "pair_id": "P176", "dialect": "msa", "prompt": "لماذا تعد حماية الأراضي الزراعية مهمة؟"}
+{"prompt_id": "P176", "pair_id": "P176", "dialect": "egy", "prompt": "ليه حماية الأراضي الزراعية مهمة؟"}
+{"prompt_id": "P177", "pair_id": "P177", "dialect": "msa", "prompt": "كيف يمكن الحد من الضوضاء في المناطق السكنية؟"}
+{"prompt_id": "P177", "pair_id": "P177", "dialect": "egy", "prompt": "إزاي نقلل الدوشة في المناطق السكنية؟"}
+{"prompt_id": "P178", "pair_id": "P178", "dialect": "msa", "prompt": "ما دور الأفراد في مواجهة التغير المناخي؟"}
+{"prompt_id": "P178", "pair_id": "P178", "dialect": "egy", "prompt": "إيه دور كل واحد في مواجهة التغير المناخي؟"}
+{"prompt_id": "P179", "pair_id": "P179", "dialect": "msa", "prompt": "كيف يؤثر تلوث المياه على الكائنات البحرية؟"}
+{"prompt_id": "P179", "pair_id": "P179", "dialect": "egy", "prompt": "تلوث الميه بيأثر إزاي على الكائنات البحرية؟"}
+{"prompt_id": "P180", "pair_id": "P180", "dialect": "msa", "prompt": "ما أهمية زراعة الأشجار في المدن؟"}
+{"prompt_id": "P180", "pair_id": "P180", "dialect": "egy", "prompt": "إيه أهمية زراعة الشجر في المدن؟"}
+{"prompt_id": "P181", "pair_id": "P181", "dialect": "msa", "prompt": "كيف يمكن ترتيب الأولويات عند وجود عدة مهام عاجلة؟"}
+{"prompt_id": "P181", "pair_id": "P181", "dialect": "egy", "prompt": "إزاي نرتّب الأولويات لما يكون عندنا كذا مهمة مستعجلة؟"}
+{"prompt_id": "P182", "pair_id": "P182", "dialect": "msa", "prompt": "ما الخطوات المنطقية لحل مشكلة غير واضحة الأسباب؟"}
+{"prompt_id": "P182", "pair_id": "P182", "dialect": "egy", "prompt": "إيه الخطوات المنطقية لحل مشكلة أسبابها مش واضحة؟"}
+{"prompt_id": "P183", "pair_id": "P183", "dialect": "msa", "prompt": "كيف تقارن بين خيارين قبل اتخاذ قرار مهم؟"}
+{"prompt_id": "P183", "pair_id": "P183", "dialect": "egy", "prompt": "إزاي تقارن بين اختيارين قبل ما تاخد قرار مهم؟"}
+{"prompt_id": "P184", "pair_id": "P184", "dialect": "msa", "prompt": "ماذا تفعل إذا كانت المعلومات المتاحة لاتخاذ قرار غير مكتملة؟"}
+{"prompt_id": "P184", "pair_id": "P184", "dialect": "egy", "prompt": "تعمل إيه لو المعلومات اللي عندك عشان تاخد قرار مش كاملة؟"}
+{"prompt_id": "P185", "pair_id": "P185", "dialect": "msa", "prompt": "كيف يمكن التحقق من صحة نتيجة حسابية؟"}
+{"prompt_id": "P185", "pair_id": "P185", "dialect": "egy", "prompt": "إزاي نتأكد إن نتيجة مسألة حسابية صحيحة؟"}
+{"prompt_id": "P186", "pair_id": "P186", "dialect": "msa", "prompt": "ما الطريقة المناسبة لتقسيم مشروع كبير إلى مهام صغيرة؟"}
+{"prompt_id": "P186", "pair_id": "P186", "dialect": "egy", "prompt": "إيه الطريقة المناسبة لتقسيم مشروع كبير لمهام صغيرة؟"}
+{"prompt_id": "P187", "pair_id": "P187", "dialect": "msa", "prompt": "كيف تتعامل مع مشكلة تتكرر رغم محاولات حلها؟"}
+{"prompt_id": "P187", "pair_id": "P187", "dialect": "egy", "prompt": "إزاي تتعامل مع مشكلة بتتكرر رغم إنك بتحاول تحلها؟"}
+{"prompt_id": "P188", "pair_id": "P188", "dialect": "msa", "prompt": "كيف يمكن تحديد السبب الجذري لمشكلة في العمل؟"}
+{"prompt_id": "P188", "pair_id": "P188", "dialect": "egy", "prompt": "إزاي نحدد السبب الأساسي لمشكلة في الشغل؟"}
+{"prompt_id": "P189", "pair_id": "P189", "dialect": "msa", "prompt": "ما العوامل التي تساعد على تقييم موثوقية مصدر معلومات؟"}
+{"prompt_id": "P189", "pair_id": "P189", "dialect": "egy", "prompt": "إيه العوامل اللي تساعدنا نقيّم مدى موثوقية مصدر معلومات؟"}
+{"prompt_id": "P190", "pair_id": "P190", "dialect": "msa", "prompt": "كيف تختار الحل الأقل تكلفة دون التأثير الكبير على الجودة؟"}
+{"prompt_id": "P190", "pair_id": "P190", "dialect": "egy", "prompt": "إزاي تختار الحل الأقل تكلفة من غير ما الجودة تتأثر بشكل كبير؟"}
+{"prompt_id": "P191", "pair_id": "P191", "dialect": "msa", "prompt": "ماذا تفعل إذا تعارضت مهمتان لهما الموعد النهائي نفسه؟"}
+{"prompt_id": "P191", "pair_id": "P191", "dialect": "egy", "prompt": "تعمل إيه لو عندك مهمتين وموعد تسليمهم في نفس الوقت؟"}
+{"prompt_id": "P192", "pair_id": "P192", "dialect": "msa", "prompt": "كيف يمكن اكتشاف التناقض بين معلومتين؟"}
+{"prompt_id": "P192", "pair_id": "P192", "dialect": "egy", "prompt": "إزاي نكتشف إن فيه تناقض بين معلومتين؟"}
+{"prompt_id": "P193", "pair_id": "P193", "dialect": "msa", "prompt": "ما أهمية تجربة حل صغير قبل تطبيقه على نطاق واسع؟"}
+{"prompt_id": "P193", "pair_id": "P193", "dialect": "egy", "prompt": "إيه أهمية إننا نجرب حل على نطاق صغير قبل ما نطبقه على نطاق كبير؟"}
+{"prompt_id": "P194", "pair_id": "P194", "dialect": "msa", "prompt": "كيف تتعامل مع قرار له فوائد ومخاطر متقاربة؟"}
+{"prompt_id": "P194", "pair_id": "P194", "dialect": "egy", "prompt": "إزاي تتعامل مع قرار فوائده ومخاطره قريبة من بعض؟"}
+{"prompt_id": "P195", "pair_id": "P195", "dialect": "msa", "prompt": "كيف يمكن تقدير الوقت اللازم لإنجاز مهمة جديدة؟"}
+{"prompt_id": "P195", "pair_id": "P195", "dialect": "egy", "prompt": "إزاي نقدر الوقت اللي هنحتاجه عشان نخلص مهمة جديدة؟"}
+{"prompt_id": "P196", "pair_id": "P196", "dialect": "msa", "prompt": "ما الخطوات التي تساعد على تحليل سبب انخفاض المبيعات؟"}
+{"prompt_id": "P196", "pair_id": "P196", "dialect": "egy", "prompt": "إيه الخطوات اللي تساعدنا نحلل سبب انخفاض المبيعات؟"}
+{"prompt_id": "P197", "pair_id": "P197", "dialect": "msa", "prompt": "كيف تتصرف عندما لا ينجح الحل الأول للمشكلة؟"}
+{"prompt_id": "P197", "pair_id": "P197", "dialect": "egy", "prompt": "تتصرف إزاي لما أول حل للمشكلة ماينجحش؟"}
+{"prompt_id": "P198", "pair_id": "P198", "dialect": "msa", "prompt": "كيف يمكن تنظيم المعلومات قبل عرضها لاتخاذ قرار؟"}
+{"prompt_id": "P198", "pair_id": "P198", "dialect": "egy", "prompt": "إزاي نرتب المعلومات قبل ما نعرضها عشان ناخد قرار؟"}
+{"prompt_id": "P199", "pair_id": "P199", "dialect": "msa", "prompt": "ما الطريقة المناسبة للتعامل مع بيانات متضاربة؟"}
+{"prompt_id": "P199", "pair_id": "P199", "dialect": "egy", "prompt": "إيه الطريقة المناسبة للتعامل مع بيانات متعارضة؟"}
+{"prompt_id": "P200", "pair_id": "P200", "dialect": "msa", "prompt": "كيف توازن بين السرعة والدقة عند إنجاز مهمة؟"}
+{"prompt_id": "P200", "pair_id": "P200", "dialect": "egy", "prompt": "إزاي توازن بين السرعة والدقة وإنت بتنجز مهمة؟"}
