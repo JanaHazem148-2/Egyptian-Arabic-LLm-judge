@@ -9,7 +9,8 @@ paths:
   tables: results/tables
 judges:                                      # names of files in configs/judges/ (without .yaml)
   - qwen7b
-prompt_variants: [ar, en]                    # which prompt files in configs/prompts/ to run
+prompt_variants: [ar, en]                    # prompt files in configs/prompts/ to run; add ar_ref, en_ref
+                                             # once items.jsonl has a 'reference' field (RQ2)
 bootstrap:
   n: 1000
   seed: 0

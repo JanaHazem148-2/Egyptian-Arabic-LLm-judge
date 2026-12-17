@@ -39,8 +39,20 @@ def load_judge(cfg):
 
 
 def token_ids(tok, tokens):
-    """First token id of each answer string. Tokenizers differ, so we check they are distinct."""
-    ids = [tok.encode(t, add_special_tokens=False)[0] for t in tokens]
+    """Token id of each answer string ('1'..'5' or 'A'/'B').
+
+    Some tokenizers (SentencePiece: Llama, Gemma, Mistral) encode "1" as a bare word-start piece
+    followed by the digit; that leading piece decodes to whitespace and is dropped. Every answer must
+    then be exactly one token, and the ids must be distinct, or the probabilities would be wrong.
+    """
+    ids = []
+    for t in tokens:
+        enc = [i for i in tok.encode(t, add_special_tokens=False) if tok.decode([i]).strip()]
+        if len(enc) != 1:
+            raise ValueError(f"Answer '{t}' is not a single token for this tokenizer: {enc}")
+        if tok.decode(enc).strip() != t:
+            raise ValueError(f"Answer '{t}' decodes to '{tok.decode(enc)}' for this tokenizer")
+        ids.append(enc[0])
     if len(set(ids)) != len(ids):
         raise ValueError(f"Answer tokens {tokens} are not distinct for this tokenizer: {ids}")
     return ids

@@ -20,6 +20,8 @@ Everything here is produced by role A. Do not commit anything that identifies an
 ```
 
 - `dialect` is `msa` or `egy`.
+- `reference` (optional) is a human-written reference answer in the item's variety. It is copied from
+  `reference_msa` / `reference_egy` in `prompts.jsonl` and is required by the `ar_ref` and `en_ref` judge prompts.
 - `pair_id` links the MSA and Egyptian versions of the same content (same prompt, same generator).
 - Splits are by `prompt_id`, so both versions of a prompt are always in the same split.
 
