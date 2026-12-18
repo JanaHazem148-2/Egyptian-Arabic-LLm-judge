@@ -1,0 +1,4 @@
+# Classical baselines (role E). Fit on the dev split only.
+methods: [raw, global_isotonic, per_dialect_isotonic, length_only]
+judge: qwen7b
+prompt_variant: ar

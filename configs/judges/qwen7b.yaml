@@ -1,0 +1,8 @@
+# Example judge. Copy this file to add more judges (e.g. a 3B and a 14B model of another family).
+# Check each model's licence and Arabic support before using it.
+name: qwen7b
+model_id: Qwen/Qwen2.5-7B-Instruct
+load_in_4bit: true            # needed on a free T4; set false on larger GPUs
+max_new_tokens: 1             # we read next-token probabilities, we do not generate text
+max_length: 2048
+batch_size: 4
