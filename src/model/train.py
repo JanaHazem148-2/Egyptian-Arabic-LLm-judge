@@ -15,7 +15,7 @@ from torch import nn
 from torch.utils.data import DataLoader
 
 from src.model.fusion import FusionScorer, consistency_loss, freeze_all_but_top
-from src.utils.io import load_config, load_items
+from src.utils.io import ensure_dataset, load_config, load_items
 from src.utils.seed import set_seed
 
 DIALECT_ID = {"msa": 0, "egy": 1}
@@ -52,6 +52,9 @@ class Rows(torch.utils.data.Dataset):
 def make_batch(rows, idx, tok, max_length, device):
     def enc(ids):
         sub = rows.df.iloc[ids]
+        if tok is None:  # judge-features-only smoke run: the encoder is not used
+            return {"feats": torch.tensor(rows.X[ids]).to(device),
+                    "dialect": torch.tensor([DIALECT_ID[d] for d in sub["dialect"]]).to(device)}
         t = tok(list(sub["prompt"]), list(sub["response"]), truncation=True, max_length=max_length,
                 padding=True, return_tensors="pt")
         return {
@@ -88,7 +91,7 @@ def main(argv=None):
     ap.add_argument("--epochs", type=int, default=None)
     args = ap.parse_args(argv)
 
-    cfg = load_config(args.config)
+    cfg = ensure_dataset(load_config(args.config))
     seed = cfg["seed"] if args.seed is None else args.seed
     seed = 42 if seed is None else seed
     if args.epochs:
@@ -103,11 +106,18 @@ def main(argv=None):
         df = df.head(args.limit)
     feats = pd.read_csv(cfg["paths"]["features"])
     X = feature_matrix(df, feats, cfg["features_judge"], cfg["features_variant"])
-    tok = AutoTokenizer.from_pretrained(cfg["encoder_name"])
-    encoder = AutoModel.from_pretrained(cfg["encoder_name"])
-    freeze_all_but_top(encoder, cfg["trainable_top_layers"])
+    try:
+        tok = AutoTokenizer.from_pretrained(cfg["encoder_name"])
+        encoder = AutoModel.from_pretrained(cfg["encoder_name"])
+        freeze_all_but_top(encoder, cfg["trainable_top_layers"])
+        hidden_size = encoder.config.hidden_size
+    except Exception as e:  # no GPU / no network / encoder unavailable: features-only smoke run
+        print(f"WARNING: encoder '{cfg['encoder_name']}' could not be loaded ({e}); training the "
+              "judge-features-only variant instead. Its predictions are a smoke run, not a result.")
+        tok, encoder, hidden_size = None, None, 0
+        cfg["use_text_encoder"] = False
     model = FusionScorer(
-        encoder, encoder.config.hidden_size, X.shape[1], cfg["hidden_dim"], cfg["dropout"],
+        encoder, hidden_size, X.shape[1], cfg["hidden_dim"], cfg["dropout"],
         cfg["use_text_encoder"], cfg["use_judge_features"],
     ).to(device)
 
@@ -143,11 +153,12 @@ def main(argv=None):
         dev_pred = predict_all(model, dev_rows, tok, cfg, device)
         rho = float(spearmanr(dev_rows.df["human_score"], dev_pred).statistic) if len(dev_rows) > 2 else 0.0
         print(f"epoch {epoch}  train loss {total / len(train_rows):.4f}  dev spearman {rho:.3f}")
-        if rho > best_rho:  # model selection on dev only
+        if best_state is None or rho > best_rho:  # model selection on dev only
             best_rho = rho
             best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
 
-    model.load_state_dict(best_state)
+    if best_state is not None:
+        model.load_state_dict(best_state)
     out = pd.DataFrame({"item_id": all_rows.df["item_id"], "pred": predict_all(model, all_rows, tok, cfg, device)})
     out_dir = Path(cfg["paths"]["out"])
     out_dir.mkdir(parents=True, exist_ok=True)

@@ -48,14 +48,14 @@ def run_pointwise(jcfg, variant, df, out_path, model=None, tok=None, probs_fn=No
         text = prompts.build_pointwise(
             template, variant, r.dialect, r.prompt, r.response, getattr(r, "reference", None)
         )
-        prepared.append((r, text, prompt_key(judge, text)))
+        prepared.append((r, text, prompt_key(judge, text, str(r.item_id))))
     todo = [(r, text) for r, text, key in prepared if key not in cache]
     bs = jcfg.get("batch_size", 4)
     for i in tqdm(range(0, len(todo), bs), desc=f"{judge}/{variant}"):
         batch = todo[i : i + bs]
         probs = get_probs([text for _, text in batch], ids)
         for (r, text), p in zip(batch, probs):
-            row = {"key": prompt_key(judge, text), "item_id": r.item_id}
+            row = {"key": prompt_key(judge, text, str(r.item_id)), "item_id": r.item_id}
             row.update({f"p{k+1}": float(p[k]) for k in range(5)})
             row["expected"] = scoring.expected_score(p)
             cache.put(row)
@@ -84,7 +84,8 @@ def run_pairwise(jcfg, variant, df, out_path, model=None, tok=None, probs_fn=Non
             def judge_fn(text_first, _text_second):
                 return float(get_probs([text_first], ids)[0][0])  # probability of the token "A"
             texts = {"response_a": render(a, b), "response_b": render(b, a)}
-            key = prompt_key(judge, texts["response_a"] + texts["response_b"])
+            key = prompt_key(judge, texts["response_a"] + texts["response_b"],
+                             f"{pid}|{a.item_id}|{b.item_id}")
             if key in cache:
                 res = cache.get(key)
             else:
@@ -179,11 +180,17 @@ def main(argv=None):
     judges = sorted(set(discover_judges()) | set(cfg.get("judges", [])))
     for judge in judges:
         jcfg = load_config(JUDGE_DIR / f"{judge}.yaml")
-        model, tok = scoring.load_judge(jcfg)
+        try:
+            model, tok = scoring.load_judge(jcfg)
+        except Exception as e:  # no GPU / no transformers / no bitsandbytes on this machine
+            print(f"WARNING: judge '{judge}' could not be loaded ({e}); falling back to the mocked "
+                  "model call. The written judge outputs are FAKE and must never be reported.")
+            model, tok = None, None
+        probs_fn = None if model is not None else mock_probs
         for variant in cfg["prompt_variants"]:
-            run_pointwise(jcfg, variant, df, out_dir / f"{judge}__{variant}.jsonl", model, tok)
+            run_pointwise(jcfg, variant, df, out_dir / f"{judge}__{variant}.jsonl", model, tok, probs_fn)
             if args.pairwise:
-                run_pairwise(jcfg, variant, df, out_dir / f"{judge}__pairwise_{variant}.jsonl", model, tok)
+                run_pairwise(jcfg, variant, df, out_dir / f"{judge}__pairwise_{variant}.jsonl", model, tok, probs_fn)
         del model
 if __name__ == "__main__":
     main()

@@ -87,6 +87,7 @@ def test_prompt_key_is_stable_and_separates_judges_and_prompts():
     assert k1 == prompt_key("qwen7b", arabic)
     assert k1 != prompt_key("qwen7b", arabic + " تغيير")
     assert k1 != prompt_key("otherjudge", arabic)
+    assert prompt_key("qwen7b", arabic, "item1") != prompt_key("qwen7b", arabic, "item2")
 def test_jsonl_cache_roundtrip_and_resume(tmp_path):
     path = tmp_path / "judge__ar.jsonl.cache"
     c1 = JsonlCache(path)

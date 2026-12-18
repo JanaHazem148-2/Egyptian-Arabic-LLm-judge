@@ -33,7 +33,7 @@ calibrate:
 	@echo "Fit the calibration baselines on the dev split"
 	$(PY) -m src.calibrate.run_calibration --config $(CONFIG) --seed $(SEED)
 # Neural fusion model (one seed). Run with SEED=0..4 for the 5-seed results
-train:
+train: features
 	@echo "Train the fusion scorer for one seed (GPU)"
 	$(PY) -m src.model.train --config configs/model/fusion.yaml --seed $(SEED)
 # Paper tables
@@ -43,7 +43,7 @@ eval:
 table_main: eval
 	@echo "Alias of 'make eval'"
 # Paper figures
-figures:
+figures: eval
 	@echo "Build the figures from the results tables"
 	$(PY) scripts/make_figures.py --table results/tables/table1.csv --out results/figures
 # Everything a fresh machine can run without a GPU: features, main table, figures.

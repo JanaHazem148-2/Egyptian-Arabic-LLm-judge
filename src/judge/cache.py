@@ -1,17 +1,20 @@
 import hashlib
 import json
 from pathlib import Path
-def prompt_key(judge_name: str, prompt_text: str) -> str:
-    """Cache key for one judge output: hash of (judge name, exact prompt text).
+def prompt_key(judge_name: str, prompt_text: str, item_key: str = "") -> str:
+    """Cache key for one judge output: hash of (judge name, exact prompt text, item identity).
 
     Keying on the rendered prompt (not just the item id) means a re-run skips an item only when the
     very same judge saw the very same prompt, so changing a prompt template or a judge model
-    invalidates exactly the affected entries.
+    invalidates exactly the affected entries. The optional item key keeps two distinct items that
+    render to identical prompt text (possible on toy data) from sharing one cache row.
     """
     h = hashlib.sha256()
     h.update(str(judge_name).encode("utf-8"))
     h.update(b"\x00")
     h.update(str(prompt_text).encode("utf-8"))
+    h.update(b"\x00")
+    h.update(str(item_key).encode("utf-8"))
     return h.hexdigest()
 class JsonlCache:
     """Append-only cache keyed by a string. Lets a Colab run resume after a disconnect."""
