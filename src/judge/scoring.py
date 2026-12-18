@@ -18,6 +18,13 @@ ARABIC_NUMBER_WORDS = {
     "أربع": 4, "اربع": 4, "أربعة": 4, "اربعة": 4,
     "خمس": 5, "خمسة": 5,
 }
+# Longest spelling variant first, so "خمسة" wins over the "خمس" inside it.
+_WORD_ALT = "|".join(sorted(ARABIC_NUMBER_WORDS, key=len, reverse=True))
+# A number word counts as a score only in a scored context: right after a score label, or in an
+# "x من 5" scale phrase. Elsewhere ("خمس نقاط" in ordinary prose) it falls through to the digits.
+_WORD_IN_CONTEXT = rf"(?<![\u0600-\u06FF])({_WORD_ALT})(?![\u0600-\u06FF])"
+_LABELLED_WORD = rf"(?:درجة|تقييم|نتيجة|score|rating|grade)\s*(?:النهائي|النهائية)?\s*[:\-–]?\s*{_WORD_IN_CONTEXT}"
+_WORD_SCALE = rf"{_WORD_IN_CONTEXT}\s*(?:من|out of|/)\s*5"
 def expected_score(probs) -> float:
     """Expected value of the 1-5 distribution (probs are renormalised over the 5 tokens)."""
     p = np.asarray(probs, dtype=float)
@@ -27,8 +34,10 @@ def extract_score(text: str) -> int:
     """Parse an integer score 1-5 out of a judge output string, in Arabic or English script.
 
     Handles: labelled scores ("الدرجة: ٤", "Score: 3"), Arabic-Indic digits, scores embedded in a
-    sentence, Arabic number words ("الدرجة: خمسة") and "x من 5" / "x/5" phrasings, where the 5 is
-    the scale and must not be read as the score.
+    sentence, labelled Arabic number words ("الدرجة: خمسة") and "x من 5" / "x/5" phrasings, where the
+    5 is the scale and must not be read as the score. A number word that appears only in ordinary
+    prose ("خمس دقايق") is not a score: the parser falls through to the digit candidates and raises
+    ValueError when nothing scored remains.
     """
     s = str(text).translate(ARABIC_INDIC_DIGITS)
     labelled = re.findall(
@@ -38,9 +47,9 @@ def extract_score(text: str) -> int:
     )
     if labelled:
         return int(labelled[-1])
-    for word, value in ARABIC_NUMBER_WORDS.items():
-        if re.search(rf"(?<![\u0600-\u06FF]){word}(?![\u0600-\u06FF])", s):
-            return value
+    m = re.search(_LABELLED_WORD, s, flags=re.IGNORECASE) or re.search(_WORD_SCALE, s)
+    if m:
+        return ARABIC_NUMBER_WORDS[m.group(1)]
     candidates = []
     for m in re.finditer(r"(?<![0-9])([1-5])(?![0-9])", s):
         before = s[max(0, m.start() - 6) : m.start()].strip().lower()

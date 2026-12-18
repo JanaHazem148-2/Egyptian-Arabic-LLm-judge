@@ -22,6 +22,9 @@ from src.judge.run_judges import dry_run, mock_probs, run_pairwise_both_orders
         ("ده رد مقبول إلى حد ما، الدرجة: ٢", 2),             # Arabic-Indic digit after Arabic prose
         ("Score: 3", 3),                                     # English judge output
         ("النتيجة: خمسة", 5),                                # Arabic number word
+        ("التقييم: أربعة", 4),                              # labelled Arabic number word
+        ("التقييم: أربعة من 5", 4),                         # labelled word in a scale phrase
+        ("الإجابة تستحق خمسة من ٥", 5),                     # word in an "x من 5" scale phrase
         ("3/5", 3),                                         # slash scale notation
     ],
 )
@@ -30,6 +33,15 @@ def test_extract_score_arabic_outputs(text, score):
 def test_extract_score_rejects_unscored_output():
     with pytest.raises(ValueError):
         scoring.extract_score("الإجابة مفيدة وصحيحة.")  # no score anywhere
+def test_extract_score_ignores_prose_number_words():
+    # A number word in ordinary prose is not a score: an explicit digit score elsewhere wins,
+    # and prose with no score at all raises instead of inventing one.
+    assert scoring.extract_score("الإجابة تغطي خمس نقاط وتستحق 3") == 3
+    assert scoring.extract_score("الإجابة تغطي خمس دقايق وتستحق درجة 2") == 2
+    with pytest.raises(ValueError):
+        scoring.extract_score("كل واحد له رأي مختلف")
+    with pytest.raises(ValueError):
+        scoring.extract_score("المتحدثين ثلاثة والكلام طويل")
 # ---- probability distribution over the score tokens ----
 def test_distribution_softmax_over_score_tokens():
     lp = {"1": -1.0, "2": -0.2, "3": -2.0, "4": -3.0, "5": -4.0}
