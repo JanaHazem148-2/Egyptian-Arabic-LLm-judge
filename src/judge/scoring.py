@@ -50,6 +50,11 @@ def extract_score(text: str) -> int:
     m = re.search(_LABELLED_WORD, s, flags=re.IGNORECASE) or re.search(_WORD_SCALE, s)
     if m:
         return ARABIC_NUMBER_WORDS[m.group(1)]
+    scale = re.search(
+        r"(?<![0-9])([1-5])(?![0-9])\s*(?:من|out of|/)\s*5", s, flags=re.IGNORECASE
+    )
+    if scale:
+        return int(scale.group(1))  # numerator of "x من 5" / "x out of 5" / "x/5"
     candidates = []
     for m in re.finditer(r"(?<![0-9])([1-5])(?![0-9])", s):
         before = s[max(0, m.start() - 6) : m.start()].strip().lower()

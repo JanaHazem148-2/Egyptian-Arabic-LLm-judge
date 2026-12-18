@@ -26,6 +26,12 @@ from src.judge.run_judges import dry_run, mock_probs, run_pairwise_both_orders
         ("التقييم: أربعة من 5", 4),                         # labelled word in a scale phrase
         ("الإجابة تستحق خمسة من ٥", 5),                     # word in an "x من 5" scale phrase
         ("3/5", 3),                                         # slash scale notation
+        ("5 من 5", 5),                                      # perfect score in an "x من 5" phrase
+        ("٥ من ٥", 5),                                      # Arabic-Indic perfect score
+        ("استحق 5 من 5", 5),                                # perfect score after Arabic prose
+        ("3 out of 5", 3),                                  # English "x out of 5" phrase
+        ("2 out of 5", 2),
+        ("I rate this 4 out of 5", 4),                      # English phrase embedded in a sentence
     ],
 )
 def test_extract_score_arabic_outputs(text, score):
