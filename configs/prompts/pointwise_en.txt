@@ -3,10 +3,10 @@ You are a careful evaluator. Rate the quality of the response to the prompt on a
 Judge only the response, not its length. The text is in {dialect_name}.
 
 Prompt:
-{prompt}
+{question}
 
 Response:
-{response}
+{answer}
 
 Answer with a single digit from 1 to 5.
 Score:

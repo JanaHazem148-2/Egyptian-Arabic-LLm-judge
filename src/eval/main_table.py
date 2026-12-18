@@ -15,7 +15,8 @@ import pandas as pd
 
 from src.eval.bootstrap import summarize
 from src.eval.metrics import all_metrics, mean_bias, spearman
-from src.utils.io import load_config, load_items, load_judge_scores
+from src.utils.io import ensure_dataset, load_config, load_items, load_judge_scores
+from src.utils.seed import set_seed
 
 
 def _systems(cfg, df):
@@ -84,8 +85,10 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True)
     ap.add_argument("--split", default="test", choices=["train", "dev", "test", "all"])
+    ap.add_argument("--seed", type=int, default=42)
     args = ap.parse_args(argv)
-    cfg = load_config(args.config)
+    cfg = ensure_dataset(load_config(args.config))
+    set_seed(args.seed)
     table = build_table(cfg, args.split)
     out = Path(cfg["paths"]["tables"])
     out.mkdir(parents=True, exist_ok=True)

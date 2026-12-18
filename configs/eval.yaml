@@ -1,4 +1,4 @@
-seed: 0
+seed: 42
 paths:
   items: data/processed/items.jsonl          # item_id, pair_id, prompt_id, dialect, prompt, response, generator
   labels: data/labels/labels.jsonl           # item_id, human_score (mean of annotators), n_annotators
@@ -13,4 +13,4 @@ prompt_variants: [ar, en]                    # prompt files in configs/prompts/ 
                                              # once items.jsonl has a 'reference' field (RQ2)
 bootstrap:
   n: 1000
-  seed: 0
+  seed: 42

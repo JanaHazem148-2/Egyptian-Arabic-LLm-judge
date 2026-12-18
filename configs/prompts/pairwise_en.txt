@@ -2,13 +2,13 @@ You are a careful evaluator. Which response answers the prompt better? The text 
 Judge quality, not length.
 
 Prompt:
-{prompt}
+{question}
 
 Response A:
-{response_a}
+{answer_a}
 
 Response B:
-{response_b}
+{answer_b}
 
 Answer with a single letter: A or B.
 Better response:

@@ -45,7 +45,7 @@ def main(argv=None):
     ap.add_argument("--max-new-tokens", type=int, default=300)
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--append", action="store_true")
-    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--seed", type=int, default=42)
     args = ap.parse_args(argv)
 
     import torch

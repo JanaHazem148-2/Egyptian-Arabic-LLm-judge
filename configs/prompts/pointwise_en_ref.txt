@@ -4,13 +4,13 @@ Judge only the response, not its length. The text is in {dialect_name}.
 A reference answer written by a human is given. Use it to check correctness and coverage; the response does not need to match its wording.
 
 Prompt:
-{prompt}
+{question}
 
 Reference answer:
 {reference}
 
 Response:
-{response}
+{answer}
 
 Answer with a single digit from 1 to 5.
 Score:

@@ -90,6 +90,7 @@ def main(argv=None):
 
     cfg = load_config(args.config)
     seed = cfg["seed"] if args.seed is None else args.seed
+    seed = 42 if seed is None else seed
     if args.epochs:
         cfg["epochs"] = args.epochs
     set_seed(seed)

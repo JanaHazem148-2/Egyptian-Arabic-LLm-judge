@@ -21,7 +21,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--items", default="data/processed/items.jsonl")
     ap.add_argument("--out", default="data/splits/split_v1.json")
-    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--fractions", type=float, nargs=3, default=[0.6, 0.2, 0.2], help="train dev test")
     args = ap.parse_args(argv)
 

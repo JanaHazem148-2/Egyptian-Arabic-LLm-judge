@@ -10,7 +10,10 @@ __pycache__/
 # large or private files
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/toy.jsonl
 results/judge_cache/
+results/synthetic/
+results/judge_dryrun/
 checkpoints/
 *.pt
 *.pth
