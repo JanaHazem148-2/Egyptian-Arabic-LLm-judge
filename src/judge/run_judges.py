@@ -26,7 +26,9 @@ def run_pointwise(model, tok, jcfg, variant, df, out_path):
     for i in tqdm(range(0, len(todo), bs), desc=f"{jcfg['name']}/{variant}"):
         batch = todo[i : i + bs]
         texts = [
-            prompts.build_pointwise(template, variant, r.dialect, r.prompt, r.response) for r in batch
+            prompts.build_pointwise(template, variant, r.dialect, r.prompt, r.response,
+                                    getattr(r, "reference", None))
+            for r in batch
         ]
         probs = scoring.next_token_probs(model, tok, texts, ids, jcfg.get("max_length", 2048))
         for r, p in zip(batch, probs):
@@ -64,6 +66,17 @@ def run_pairwise(model, tok, jcfg, variant, df, out_path):
     write_jsonl(out_path, rows)
 
 
+def check_references(df, variants):
+    """Fail before loading any model if a reference variant is asked for but items lack references."""
+    if not any(prompts.uses_reference(v) for v in variants):
+        return
+    if "reference" not in df.columns:
+        raise ValueError("A '_ref' prompt variant is configured, but items.jsonl has no 'reference' field")
+    missing = df.loc[~df["reference"].fillna("").astype(str).str.strip().astype(bool), "item_id"]
+    if len(missing):
+        raise ValueError(f"{len(missing)} items have no reference answer, e.g. {list(missing[:5])}")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", required=True)
@@ -76,6 +89,7 @@ def main(argv=None):
     df = load_items(cfg)
     if args.limit:
         df = df.head(args.limit)
+    check_references(df, cfg["prompt_variants"])
     out_dir = Path(cfg["paths"]["judge_outputs"])
     out_dir.mkdir(parents=True, exist_ok=True)
 

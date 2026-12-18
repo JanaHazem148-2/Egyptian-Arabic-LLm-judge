@@ -1,7 +1,6 @@
 import numpy as np
 import pandas as pd
-
-from src.eval.metrics import all_metrics, mean_bias, position_flip_rate, qwk, spearman
+from src.eval.metrics import all_metrics, kendall, mean_bias, position_flip_rate, qwk, spearman
 from src.judge.scoring import expected_score
 
 
@@ -39,3 +38,11 @@ def test_position_flip_rate():
         {"pair_key": "b", "order": 1, "first_item": "y", "second_item": "x", "p_first": 0.9},
     ]
     assert position_flip_rate(pd.DataFrame(rows)) == 0.5
+
+
+def test_kendall():
+    # same order as humans
+    assert abs(kendall([1, 2, 3, 4], [10, 20, 30, 40]) - 1.0) < 1e-9
+    # exactly the opposite order
+    assert abs(kendall([1, 2, 3, 4], [40, 30, 20, 10]) - (-1.0)) < 1e-9
+

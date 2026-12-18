@@ -2,6 +2,8 @@
 
 Input:  data/raw/prompts.jsonl, one row per prompt WRITTEN BY HUMANS in both varieties:
         {"prompt_id": "p001", "prompt_msa": "...", "prompt_egy": "..."}
+        Optional "reference_msa" and "reference_egy" (human reference answers) are copied to each item
+        as "reference", for the '_ref' judge prompt variants.
 Output: data/processed/items.jsonl with two items per (prompt, generator): one MSA, one Egyptian.
 Plan: the model answers the MSA prompt; then it is asked to rewrite its own answer in natural Egyptian
 Arabic, so both versions have the same content. A NATIVE EGYPTIAN SPEAKER MUST REVIEW the Egyptian text
@@ -65,6 +67,9 @@ def main(argv=None):
                      "prompt": p["prompt_msa"], "response": msa, "generator": args.name})
         rows.append({"item_id": f"{pair_id}_egy", "pair_id": pair_id, "prompt_id": p["prompt_id"], "dialect": "egy",
                      "prompt": p["prompt_egy"], "response": egy, "generator": args.name})
+        for row, d in zip(rows[-2:], ("msa", "egy")):
+            if p.get(f"reference_{d}"):
+                row["reference"] = p[f"reference_{d}"]
     write_jsonl(args.out, rows)
     print(f"wrote {len(rows)} items to {args.out}")
 

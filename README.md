@@ -82,7 +82,7 @@ On Windows, activate with `.venv\Scripts\Activate.ps1` (PowerShell) or `source .
 To run only the evaluation code and tests, without PyTorch or a GPU:
 
 ```bash
-pip install numpy pandas scipy scikit-learn pyyaml tqdm pytest
+pip install numpy==2.4.4 pandas==3.0.2 scipy==1.17.1 scikit-learn==1.8.0 pyyaml==6.0.3 tqdm==4.67.3 pytest==9.0.3
 ```
 
 Notes:
