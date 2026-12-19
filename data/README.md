@@ -44,3 +44,14 @@ Everything here is produced by role A. Do not commit anything that identifies an
 ## Consent and pay
 
 TODO: how annotators were recruited, what they were told, how they were paid or credited.
+
+## Extra prompts from AraDiCE (optional)
+
+AraDiCE (`QCRI/AraDiCE`) has MSA and Egyptian versions of QA benchmarks. It has no quality ratings, so it supplies prompts, not labels.
+`src/data/aradice.py` loads it with `load_dataset("QCRI/AraDiCE")` and writes `data/raw/prompts_aradice.jsonl`
+(ids start with `A`, so they never collide with `P001`-style ids). The subset and column names were not verified when
+the loader was written; run `python -m src.data.aradice --inspect` first (needs internet), then see the module docstring.
+Generate responses for these prompts with `--prompts data/raw/prompts_aradice.jsonl --out data/processed/unlabeled_items.jsonl`;
+the notebook (section 13) validates that file into `data/processed/unlabeled_pool_clean.jsonl`.
+Keep these prompts out of `prompts.jsonl`, so the labeled set stays the team's own parallel prompts.
+Licence: not yet verified, see `data/provenance_and_consent_checklist.csv`.
