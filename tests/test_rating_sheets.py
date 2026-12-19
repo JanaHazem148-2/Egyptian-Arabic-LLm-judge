@@ -74,3 +74,38 @@ def test_collect_accepts_reason_column(items, tmp_path):
     raw = tmp_path / "r.csv"
     collect_rating_sheets.main(["--sheets", str(f), "--items", str(items), "--out", str(raw)])
     assert pd.read_csv(raw)["comment"].tolist() == ["ok"]
+
+
+def test_existing_ratings_are_reused_not_repeated(tmp_path):
+    rows = [{"item_id": f"P{i:03d}_g_{d}", "prompt": "س", "response": "ج", "dialect": d, "generator": "g"}
+            for i in range(1, 41) for d in ("msa", "egy")]
+    p = tmp_path / "items.jsonl"; write_jsonl(p, rows)
+    ex = pd.DataFrame({"item_id": [r["item_id"] for r in rows[:12]],
+                       "annotator_id": ["ann1"] * 6 + ["ann2"] * 3 + ["ann3"] * 3, "score": 3})
+    ex.to_csv(tmp_path / "ex.csv", index=False)
+    out = tmp_path / "s"
+    make_rating_sheets.main(["--items", str(p), "--out-dir", str(out), "--per-item", "2", "--existing", str(tmp_path / "ex.csv")])
+    idmap = dict(pd.read_csv(out / "id_map.csv").values)
+    new = {a: pd.read_csv(out / f"rating_sheet_{a}.csv", encoding="utf-8-sig")["item_id"].map(idmap)
+           for a in ("ann1", "ann2", "ann3")}
+    allnew = pd.concat(new.values()).value_counts()
+    done = ex.groupby("item_id").size()
+    for item in (r["item_id"] for r in rows):
+        assert allnew.get(item, 0) + done.get(item, 0) == 2           # every item ends with exactly 2 ratings
+    for _, r in ex.iterrows():
+        assert r["item_id"] not in set(new[r["annotator_id"]])        # nobody re-rates their own item
+    totals = [len(new[a]) + int((ex["annotator_id"] == a).sum()) for a in new]
+    assert max(totals) - min(totals) <= 2                             # loads stay balanced
+
+
+def test_sheets_hide_generator_and_dialect_and_map_back(items, tmp_path):
+    out = tmp_path / "sheets"
+    make_rating_sheets.main(["--items", str(items), "--out-dir", str(out), "--annotators", "ann1", "ann2"])
+    a = pd.read_csv(out / "rating_sheet_ann1.csv", encoding="utf-8-sig")
+    assert a["item_id"].str.fullmatch(r"R[0-9a-f]{8}").all()          # no "g", "msa" or "egy" in the id
+    assert not a.astype(str).apply(lambda c: c.str.contains("_msa|_egy")).any().any()
+    f = out / "rating_sheet_ann1.csv"
+    a["score"] = 3; a.to_csv(f, index=False, encoding="utf-8-sig")
+    raw = tmp_path / "raw.csv"
+    collect_rating_sheets.main(["--sheets", str(f), "--items", str(items), "--out", str(raw)])
+    assert set(pd.read_csv(raw)["item_id"]) == set(pd.read_json(items, lines=True)["item_id"])   # real ids restored
