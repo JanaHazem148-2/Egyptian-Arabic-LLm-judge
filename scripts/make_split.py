@@ -20,12 +20,15 @@ from src.utils.io import read_jsonl
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--items", default="data/processed/items.jsonl")
+    ap.add_argument("--prompts", default=None,
+                    help="split straight from the prompt file (data/raw/prompts.jsonl). The split only depends on "
+                         "prompt_id, so it can be frozen BEFORE responses or ratings exist")
     ap.add_argument("--out", default="data/splits/split_v1.json")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--fractions", type=float, nargs=3, default=[0.6, 0.2, 0.2], help="train dev test")
     args = ap.parse_args(argv)
 
-    prompts = sorted({r["prompt_id"] for r in read_jsonl(args.items)})
+    prompts = sorted({r["prompt_id"] for r in read_jsonl(args.prompts or args.items)})
     rng = np.random.default_rng(args.seed)
     rng.shuffle(prompts)
     n = len(prompts)

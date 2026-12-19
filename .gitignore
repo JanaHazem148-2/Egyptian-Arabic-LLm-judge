@@ -27,3 +27,8 @@ Thumbs.db
 
 # toy data (fake) and local outputs
 toy/
+
+data/labels/rating_sheets/
+data/labels/llm_ratings*.csv
+data/labels/*unverified*.csv
+data/processed/items.jsonl

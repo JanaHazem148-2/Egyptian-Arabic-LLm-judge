@@ -15,3 +15,5 @@ transformers==5.8.1
 accelerate==1.13.0
 bitsandbytes==0.51.0; platform_system != "Windows"
 peft==0.22.0
+# Loading public datasets from Hugging Face (src/data/aradice.py); tested with 4.8.5 and 5.2.0.
+datasets>=4.8
