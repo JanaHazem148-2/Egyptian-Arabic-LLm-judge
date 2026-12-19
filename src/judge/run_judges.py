@@ -154,12 +154,31 @@ def dry_run(n=10, config="configs/eval.yaml", out_dir="results/judge_dryrun", se
         f"in {elapsed:.2f}s (mocked model call; no GPU or weights needed). Outputs: {out}"
     )
     return elapsed
+def resolve_judges(cfg, only=None):
+    """Judges to run: --judges override, else `judges` in the eval config (the same list features,
+    calibration and the main table read, so every stage stays consistent). Each needs a config file."""
+    names = list(only) if only else list(cfg.get("judges") or discover_judges())
+    absent = [n for n in names if not (JUDGE_DIR / f"{n}.yaml").exists()]
+    if absent:
+        raise FileNotFoundError(f"No judge config in {JUDGE_DIR} for: {absent}")
+    return names
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="configs/eval.yaml")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--limit", type=int, default=None, help="only the first N items (for testing)")
     ap.add_argument("--pairwise", action="store_true")
+    ap.add_argument("--judges", nargs="+", default=None, help="run only these judge configs")
+    ap.add_argument("--items", default=None,
+                    help="score this items file WITHOUT labels (e.g. the unlabeled pool); needs --out-dir")
+    ap.add_argument("--out-dir", default=None, help="judge output directory (default: paths.judge_outputs)")
+    ap.add_argument("--allow-mock", action="store_true",
+                    help="if a judge cannot be loaded, use the mocked model call. Outputs are FAKE "
+                         "and a FAKE marker file is written next to them. Never use for results.")
+    ap.add_argument("--allow-synthetic", action="store_true",
+                    help="if the real dataset files are missing, generate a synthetic dataset (FAKE)")
     ap.add_argument("--dry-run", type=int, default=None, metavar="N",
                     help="run the judge pipeline on N toy items with a mocked model call, print the "
                          "elapsed time and exit (no GPU needed)")
@@ -169,28 +188,42 @@ def main(argv=None):
     if args.dry_run is not None:
         dry_run(n=args.dry_run, config=args.config, out_dir=args.dry_out, seed=args.seed)
         return
-    cfg = ensure_dataset(load_config(args.config))
-    from src.utils.io import load_items
-    df = load_items(cfg)
+    cfg = load_config(args.config)
+    if args.items:
+        if not args.out_dir:
+            raise SystemExit("--items needs --out-dir, so pool outputs never mix with the labeled ones")
+        from src.utils.io import load_items_only
+        df = load_items_only(args.items)
+    else:
+        cfg = ensure_dataset(cfg, allow_synthetic=args.allow_synthetic)
+        df = load_items(cfg)
     if args.limit:
         df = df.head(args.limit)
     check_references(df, cfg["prompt_variants"])
-    out_dir = Path(cfg["paths"]["judge_outputs"])
+    out_dir = Path(args.out_dir or cfg["paths"]["judge_outputs"])
     out_dir.mkdir(parents=True, exist_ok=True)
-    judges = sorted(set(discover_judges()) | set(cfg.get("judges", [])))
-    for judge in judges:
+    for judge in resolve_judges(cfg, args.judges):
         jcfg = load_config(JUDGE_DIR / f"{judge}.yaml")
         try:
             model, tok = scoring.load_judge(jcfg)
         except Exception as e:  # no GPU / no transformers / no bitsandbytes on this machine
-            print(f"WARNING: judge '{judge}' could not be loaded ({e}); falling back to the mocked "
-                  "model call. The written judge outputs are FAKE and must never be reported.")
+            if not args.allow_mock:
+                raise SystemExit(f"Judge '{judge}' could not be loaded: {e}\n"
+                                 "Refusing to write fake outputs. Fix the environment (GPU, bitsandbytes, "
+                                 "HF_TOKEN for gated models) or pass --allow-mock for a smoke test.")
+            print(f"WARNING: judge '{judge}' not loaded ({e}); using the MOCKED model call. FAKE outputs.")
+            (out_dir / "FAKE_MOCK_OUTPUTS.txt").write_text(
+                "Written with --allow-mock: these judge outputs are fake. Never report them.\n", encoding="utf-8")
             model, tok = None, None
         probs_fn = None if model is not None else mock_probs
         for variant in cfg["prompt_variants"]:
             run_pointwise(jcfg, variant, df, out_dir / f"{judge}__{variant}.jsonl", model, tok, probs_fn)
-            if args.pairwise:
-                run_pairwise(jcfg, variant, df, out_dir / f"{judge}__pairwise_{variant}.jsonl", model, tok, probs_fn)
+        if args.pairwise:
+            # The pairwise template is English-only and ignores the pointwise prompt variant, so running it
+            # once per variant gave two identical files and doubled the GPU time. Run it once.
+            run_pairwise(jcfg, "en", df, out_dir / f"{judge}__pairwise_en.jsonl", model, tok, probs_fn)
         del model
+
+
 if __name__ == "__main__":
     main()

@@ -1,0 +1,10 @@
+# Different family (cross-family agreement). Gated: needs HF_TOKEN and acceptance of the Llama 3.1 community licence. Arabic is officially supported.
+# NOT verified here (no network): confirm the model id, licence and Arabic support before running, then add
+# "llama8b" to `judges` in configs/eval.yaml AFTER its outputs exist (features, calibration and the table read that list).
+name: llama8b
+model_id: meta-llama/Llama-3.1-8B-Instruct
+load_in_4bit: true
+max_new_tokens: 1
+max_length: 2048
+batch_size: 4
+seed: 42

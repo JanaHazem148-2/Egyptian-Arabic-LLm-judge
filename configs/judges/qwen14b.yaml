@@ -1,0 +1,10 @@
+# Qwen family, large (judge-size ablation). Needs a 24 GB+ GPU in 4-bit; Apache-2.0 per the model card, verify.
+# NOT verified here (no network): confirm the model id, licence and Arabic support before running, then add
+# "qwen14b" to `judges` in configs/eval.yaml AFTER its outputs exist (features, calibration and the table read that list).
+name: qwen14b
+model_id: Qwen/Qwen2.5-14B-Instruct
+load_in_4bit: true
+max_new_tokens: 1
+max_length: 2048
+batch_size: 2
+seed: 42
