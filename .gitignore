@@ -1,3 +1,8 @@
+<<<<<<< HEAD
+
+__pycache__/
+.pytest_cache/
+=======
 # secrets
 .env
 *.key
@@ -24,3 +29,4 @@ Thumbs.db
 
 # toy data (fake) and local outputs
 toy/
+>>>>>>> origin/main
