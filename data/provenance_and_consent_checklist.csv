@@ -7,3 +7,4 @@ Annotator consent,"Purpose, task, time, voluntary participation, retention expla
 Annotator compensation/credit,Record policy without personal identifiers,Pending
 Anonymous annotator IDs,Use ann1/ann2/ann3 only in dataset,Required
 Data redistribution licence,"Confirm prompts, responses, and labels can be shared",Pending
+AraDiCE prompts (QCRI/AraDiCE),"Record the dataset card licence and cite Mousi et al. 2024; confirm prompts and gold answers may be redistributed",Pending verification

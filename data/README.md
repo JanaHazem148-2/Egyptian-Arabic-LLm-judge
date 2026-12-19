@@ -24,3 +24,14 @@ Explain research purpose, task, expected time, voluntary participation, data ret
 4. Human scores are subjective; report annotator count, agreement, adjudication, and rubric version.
 5. A 60/20/20 prompt-level split reduces paired-prompt leakage but does not guarantee topic or source independence.
 6. Unlabeled-pool size and quality must be measured from actual generated data; do not duplicate examples to reach a target count.
+
+## Extra prompts from AraDiCE (optional)
+
+AraDiCE (`QCRI/AraDiCE`) has MSA and Egyptian versions of QA benchmarks. It has no quality ratings, so it supplies prompts, not labels.
+`src/data/aradice.py` loads it with `load_dataset("QCRI/AraDiCE")` and writes `data/raw/prompts_aradice.jsonl`
+(ids start with `A`, so they never collide with `P001`-style ids). The subset and column names were not verified when
+the loader was written; run `python -m src.data.aradice --inspect` first (needs internet), then see the module docstring.
+Generate responses for these prompts with `--prompts data/raw/prompts_aradice.jsonl --out data/processed/unlabeled_items.jsonl`;
+the notebook (section 13) validates that file into `data/processed/unlabeled_pool_clean.jsonl`.
+Keep these prompts out of `prompts.jsonl`, so the labeled set stays the team's own parallel prompts.
+Licence: not yet verified, see `data/provenance_and_consent_checklist.csv`.
