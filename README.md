@@ -66,7 +66,7 @@ Full definitions are in the [evaluation protocol](docs/protocol.md).
 
 ## Installation
 
-CI runs on Python 3.12. Running the judges, response generation, and fusion training on real data calls for a GPU; a free
+CI runs on Python 3.12. The code targets Python 3.10 or newer. Running the judges, response generation, and fusion training on real data calls for a GPU; a free
 Colab or Kaggle instance is the intended target.
 
 ```bash
@@ -98,26 +98,36 @@ python -m pytest -q    # the fusion model test is skipped if PyTorch is missing
 ```
 
 ## Quick start
+On a clean machine (Colab or laptop), copy-paste these three commands in order from the repository root:
+```bash
+pip install -r requirements.txt
+make test
+make all
+```
+`make all` runs `make features`, `make eval` and `make figures`. Until the real dataset files
+(`data/processed/items.jsonl`, `data/labels/labels.jsonl`, `data/splits/split_v1.json`) are present, those
+targets generate a synthetic dataset under `results/synthetic/` so every command still runs end to end and
+produces `results/features.csv`, `results/tables/table1.csv` and `results/figures/fig1_dialect_gap.png`.
+The synthetic numbers are placeholders for the pipeline only, never for the paper.
 
-Run the evaluation path on synthetic data, with no GPU:
+To time the judge pipeline on 10 toy items without a GPU (the model call is mocked), run:
+```bash
+python -m src.judge.run_judges --dry-run 10
+```
+It loads the 10 synthetic Egyptian-Arabic QA items in `data/raw/toy.jsonl`, scores them with every judge
+config in `configs/judges/` in both prompt languages, prints the elapsed time and exits.
 
+The same evaluation path on the generated toy dataset, also without a GPU:
 ```bash
 make toy_all
 ```
-
 Without `make` (for example, on Windows):
-
 ```bash
-python scripts/make_toy_data.py --out toy --seed 0
+python scripts/make_toy_data.py --out toy --seed 42
 python -m src.judge.features --config toy/eval_toy.yaml
 python -m src.calibrate.run_calibration --config toy/eval_toy.yaml --cal-config toy/calibration_toy.yaml
 python -m src.eval.main_table --config toy/eval_toy.yaml
 ```
-
-This prints a results table and writes it to `toy/tables/table1.csv`.
-
-> **The toy numbers are not findings.** The generator deliberately makes the judge noisier and more generous on Egyptian
-> Arabic so that the pipeline has a gap to detect.
 
 ## Running the full study
 
@@ -129,11 +139,19 @@ file formats are described in [`data/README.md`](data/README.md).
 | 1 | Generate responses (GPU) | `python -m src.generate.generate_responses --model <model-id> --name <name> --append` | `data/processed/items.jsonl` |
 | 2 | Merge human ratings | `python scripts/merge_annotations.py --ratings data/labels/raw_ratings.csv` | `data/labels/labels.jsonl` |
 | 3 | Create the split | `python scripts/make_split.py` | `data/splits/split_v1.json` |
-| 4 | Run the judges (GPU) | `make judge` | `results/judge_outputs/` |
+| 4 | Run the judges (GPU) | `make judges` | `results/judge_outputs/` |
 | 5 | Build features | `make features` | `results/features.csv` |
 | 6 | Fit the baselines | `make calibrate` | `results/predictions/*.csv` |
-| 7 | Train the fusion scorer (GPU) | `make train SEED=0`, repeated for seeds 0 to 4 | `results/predictions/fusion_seed*.csv` |
-| 8 | Build the main table | `make table_main` | `results/tables/table1.csv` |
+| 7 | Train the fusion scorer (GPU) | `make train SEED=42`, repeated for the seeds of the study | `results/predictions/fusion_seed*.csv` |
+| 8 | Build the main table | `make eval` | `results/tables/table1.csv` |
+| 9 | Build the figures | `make figures` | `results/figures/fig1_dialect_gap.png` |
+
+Everything a GPU-less machine can run is also available as `make all`, and `make clean` removes all
+generated outputs. Judge outputs are cached under the judge output paths keyed by
+(judge name, prompt hash), so an interrupted judge run resumes where it stopped.
+`results/features.csv` holds, per item: the response length (`response_length`, also as the legacy
+`resp_len`), and per judge both the per-variant columns `{judge}_{variant}_p1..p5` with
+`{judge}_{variant}_expected` and the variant-averaged `{judge}_p1..p5` used by the fusion model.
 
 Without `make`, run the matching `python -m ...` command from the [`Makefile`](Makefile).
 
@@ -191,6 +209,33 @@ src/
   utils/     Input/output and seeding
 tests/       Unit tests and an end-to-end toy test
 ```
+
+## Implementation details
+- **Assumed GPU:** a free Colab/Kaggle T4 (16 GB) with 4-bit quantisation for the 7B judge
+  (`load_in_4bit: true` in `configs/judges/qwen7b.yaml`). An A100 (40 GB) runs the same config with
+  `load_in_4bit: false` and a larger batch size. Tests, the dry run and the synthetic fallback run
+  on CPU only.
+- **How a judge score is computed:** no text is sampled. The prompt ends right before the answer, and
+  the judge's next-token probabilities over the score tokens `1`..`5` are read; the reported score is
+  the expected value of that distribution. Free-text judge output is parsed by
+  `src/judge/scoring.py:extract_score` (Arabic and English scripts), and token-level logprob dicts are
+  turned into the 1-5 distribution by `extract_score_distribution`.
+- **Position bias:** pairwise judging asks every pair in both orders (`run_pairwise_both_orders`) and
+  reports the flip rate and the first-position preference.
+- **Caching:** every judge output is written to an append-only JSON-lines cache keyed by a SHA-256 of
+  (judge name, rendered prompt), so re-runs skip already-scored items and an interrupted run resumes.
+- **Seeds:** every entry point takes `--seed` (default 42); `configs/eval.yaml` pins `seed: 42`, and
+  the bootstrap and the toy generator are seeded from it.
+- **Hours per run (measured estimates):** the CPU dry run of 10 items x 1 judge x 2 prompt variants
+  completes in well under a second. On a T4 with the 4-bit 7B judge, pointwise scoring runs at roughly
+  6-10 items/second in batches of 4, so 1,000 items across two prompt variants take about 4-6 minutes;
+  response generation (300 tokens per response) dominates at roughly 1.5-2 s per item, i.e. about 1 hour
+  per 1,800 items per generator.
+- **Total compute estimate:** for the planned study (2 generators x 2 dialects x 600 prompts = 2,400
+  items, one 7B judge x 2 prompt variants, plus 5 fusion-training seeds on the MARBERT encoder), the
+  budget is approximately 4-6 T4 GPU-hours: about 1 hour for generation, under 1 hour for judging, and
+  2-4 hours for fusion training and reruns. Add the pairwise both-orders pass (about 2x the pointwise
+  time on the pair subset) when reporting position bias.
 
 ## Project status
 

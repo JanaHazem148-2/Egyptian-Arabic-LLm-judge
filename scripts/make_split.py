@@ -24,7 +24,7 @@ def main(argv=None):
                     help="split straight from the prompt file (data/raw/prompts.jsonl). The split only depends on "
                          "prompt_id, so it can be frozen BEFORE responses or ratings exist")
     ap.add_argument("--out", default="data/splits/split_v1.json")
-    ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--fractions", type=float, nargs=3, default=[0.6, 0.2, 0.2], help="train dev test")
     args = ap.parse_args(argv)
 
