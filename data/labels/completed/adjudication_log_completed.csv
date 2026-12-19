@@ -1,0 +1,140 @@
+﻿item_id,reason,third_rater_score,resolution_rule,final_decision,adjudicator_anon_id
+P001_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P002_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P002_qwen1_5b_egy,low_score_flag,3,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P003_qwen1_5b_egy,"disagreement_spread_2 (3,5,4)",4,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P004_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P004_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P005_qwen1_5b_msa,low_score_flag,3,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P006_qwen1_5b_msa,low_score_flag,3,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P006_qwen1_5b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P011_qwen1_5b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P013_qwen1_5b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P015_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P017_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P021_qwen1_5b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P025_qwen1_5b_msa,"disagreement_spread_2 (4,2,3); low_score_flag",3,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P027_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P031_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P032_qwen1_5b_msa,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P037_qwen1_5b_msa,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P038_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P041_qwen1_5b_egy,"disagreement_spread_2 (2,4,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P043_qwen1_5b_egy,low_score_flag,3,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P046_qwen1_5b_msa,low_score_flag,3,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P057_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P062_qwen1_5b_egy,"disagreement_spread_2 (4,2,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P063_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P065_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P065_qwen1_5b_egy,low_score_flag,2,adjudicator_override_quality_issue,reject_or_revise (final_score=2),EGY_ADJ_01
+P072_qwen1_5b_msa,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P075_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P075_qwen1_5b_egy,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P076_qwen1_5b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P077_qwen1_5b_msa,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P082_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P083_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P086_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P092_qwen1_5b_msa,"disagreement_spread_2 (2,4,3); low_score_flag",3,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P101_qwen1_5b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P103_qwen1_5b_egy,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P110_qwen1_5b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P110_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P112_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P113_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P114_qwen1_5b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P115_qwen1_5b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P116_qwen1_5b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P118_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P118_qwen1_5b_egy,"disagreement_spread_2 (4,2,3); low_score_flag",3,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P120_qwen1_5b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P121_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P136_qwen1_5b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P137_qwen1_5b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P145_qwen1_5b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P147_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P148_qwen1_5b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P152_qwen1_5b_egy,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P154_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P158_qwen1_5b_msa,"disagreement_spread_2 (2,4,3); low_score_flag",3,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P163_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P164_qwen1_5b_msa,low_score_flag,3,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P164_qwen1_5b_egy,low_score_flag,3,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P166_qwen1_5b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P171_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P173_qwen1_5b_egy,low_score_flag,1,adjudicator_override_quality_issue,reject_or_revise (final_score=2),EGY_ADJ_01
+P175_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P179_qwen1_5b_msa,"disagreement_spread_2 (4,2,3); low_score_flag",3,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P183_qwen1_5b_msa,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P185_qwen1_5b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P186_qwen1_5b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P001_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P002_qwen3b_msa,"disagreement_spread_2 (2,4,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P005_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P007_qwen3b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P012_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P020_qwen3b_egy,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P022_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P023_qwen3b_msa,"disagreement_spread_2 (4,3,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P023_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P026_qwen3b_msa,"disagreement_spread_2 (2,4,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P027_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P037_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P038_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P039_qwen3b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P043_qwen3b_egy,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P046_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P049_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P056_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P057_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P062_qwen3b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P063_qwen3b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P066_qwen3b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P071_qwen3b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P077_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P083_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P088_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P089_qwen3b_msa,"disagreement_spread_2 (4,2,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P090_qwen3b_egy,"disagreement_spread_2 (2,4,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P092_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P095_qwen3b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P096_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P097_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P098_qwen3b_egy,"disagreement_spread_2 (4,2,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P100_qwen3b_egy,"disagreement_spread_2 (2,4,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P103_qwen3b_msa,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P104_qwen3b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P105_qwen3b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P107_qwen3b_egy,"disagreement_spread_2 (2,4,2); low_score_flag",2,majority_vote,flag_for_revision (final_score=2),EGY_ADJ_01
+P108_qwen3b_egy,"disagreement_spread_2 (2,4,3); low_score_flag",3,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P109_qwen3b_msa,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P110_qwen3b_msa,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P117_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P118_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P120_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P122_qwen3b_egy,"disagreement_spread_2 (4,3,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P124_qwen3b_msa,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P125_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P127_qwen3b_msa,"disagreement_spread_2 (4,5,3)",3,third_rater_median,accept_with_score_4,EGY_ADJ_01
+P128_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P131_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P132_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P140_qwen3b_msa,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P141_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P144_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P147_qwen3b_msa,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P155_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P157_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P160_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P169_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P169_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P171_qwen3b_msa,low_score_flag,3,third_rater_median,flag_for_revision (final_score=3),EGY_ADJ_01
+P173_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P177_qwen3b_msa,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P177_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P180_qwen3b_egy,"disagreement_spread_2 (3,4,2); low_score_flag",2,third_rater_median,accept_with_score_3,EGY_ADJ_01
+P183_qwen3b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P185_qwen3b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P188_qwen3b_egy,"disagreement_spread_2 (4,4,2); low_score_flag",2,majority_vote,accept_with_score_4,EGY_ADJ_01
+P197_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
+P198_qwen3b_egy,low_score_flag,2,third_rater_median,flag_for_revision (final_score=2),EGY_ADJ_01
