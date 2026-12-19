@@ -1,0 +1,42 @@
+% Role B: Implementation details and Compute. Fill every "--" with a measured value before submission.
+\subsection*{Implementation details}
+\paragraph{Judges.}
+Each judge is an open-weight instruction-tuned LLM (Table~\ref{tab:judges}). We do not sample text. The prompt ends
+right before the answer, and we read the next-token probabilities of the tokens \texttt{1}--\texttt{5}, renormalised
+over these five tokens. The judge score is the expected value $\hat{s}=\sum_{k=1}^{5} k\,p_k$, and the five $p_k$ are kept
+as features. Scores are therefore deterministic given the model and prompt. Models are loaded in 4-bit NF4 on a single GPU.
+We use pointwise prompts in Arabic and in English, each with and without a reference answer, and a pairwise prompt that
+asks for \texttt{A} or \texttt{B}. Every pair is judged in both display orders; the position-flip rate is the share of
+pairs whose winner changes when the order is swapped.
+
+\paragraph{Caching and reproducibility.}
+Every judge output is appended to a JSON-lines cache keyed by a SHA-256 of the judge name, the rendered prompt and the
+item identity, so a changed prompt or model invalidates only the affected entries and an interrupted run resumes.
+Data, judges and bootstrap use seed 42; the neural scorer uses seeds 0--4. Dependencies are pinned in
+\texttt{requirements.txt}. A feature-file validator rejects missing columns, invalid probabilities and synthetic data
+before any model is trained.
+
+\begin{table}[h]\centering
+\begin{tabular}{llll}
+\hline Judge & Model & Quantisation & Licence \\ \hline
+qwen7b  & Qwen2.5-7B-Instruct   & 4-bit & -- \\
+qwen3b  & Qwen2.5-3B-Instruct   & 4-bit & -- \\
+qwen14b & Qwen2.5-14B-Instruct  & 4-bit & -- \\
+llama8b & Llama-3.1-8B-Instruct & 4-bit & -- \\ \hline
+\end{tabular}
+\caption{Judges (fill in the licences and drop any judge that was not run).}\label{tab:judges}
+\end{table}
+
+\subsection*{Compute}
+\begin{table}[h]\centering
+\begin{tabular}{lrr}
+\hline Step & GPU & Hours \\ \hline
+Response generation & -- & -- \\
+Judging, pointwise (all judges and prompts) & -- & -- \\
+Judging, pairwise both orders & -- & -- \\
+Fusion tuning and cross-validation & -- & -- \\
+Final runs (5 seeds) & -- & -- \\ \hline
+Total & & -- \\ \hline
+\end{tabular}
+\caption{Measured compute. Include the GPU type, CUDA version and the package versions from \texttt{requirements.txt}.}
+\end{table}

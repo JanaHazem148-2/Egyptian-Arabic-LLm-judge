@@ -32,3 +32,8 @@ data/labels/rating_sheets/
 data/labels/llm_ratings*.csv
 data/labels/*unverified*.csv
 data/processed/items.jsonl
+
+# generated output: only the README is tracked
+results/*
+!results/.gitkeep
+!results/README.md

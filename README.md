@@ -153,6 +153,14 @@ generated outputs. Judge outputs are cached under the judge output paths keyed b
 `resp_len`), and per judge both the per-variant columns `{judge}_{variant}_p1..p5` with
 `{judge}_{variant}_expected` and the variant-averaged `{judge}_p1..p5` used by the fusion model.
 
+Extra targets: `make check_features` (run it before training: it rejects a features file with missing columns, NaN,
+bad probabilities, missing items or synthetic data), `make pairwise` (both-order pairwise judging), `make pool_features`
+(judge scores for the unlabeled pool, `data/processed/unlabeled_pool_clean.jsonl`, for pseudo-label pretraining) and
+`make train_seeds` (neural seeds 0-4).
+
+`make judges` stops if a judge cannot be loaded or the real dataset files are missing. `--allow-mock` and
+`--allow-synthetic` exist for code smoke tests only and mark their outputs as fake; see [`results/README.md`](results/README.md).
+
 Without `make`, run the matching `python -m ...` command from the [`Makefile`](Makefile).
 
 Before you run them:
@@ -188,8 +196,10 @@ The flip-rate metric is implemented in [`src/eval/metrics.py`](src/eval/metrics.
 | [`configs/calibration/calibration.yaml`](configs/calibration/calibration.yaml) | Baseline methods and the judge they calibrate |
 | [`configs/model/fusion.yaml`](configs/model/fusion.yaml) | Encoder, training hyperparameters, ablation switches |
 
-To add a judge, copy [`configs/judges/qwen7b.yaml`](configs/judges/qwen7b.yaml), edit it, and add its name to `judges` in
-`configs/eval.yaml`.
+To add a judge, copy [`configs/judges/qwen7b.yaml`](configs/judges/qwen7b.yaml), edit it, run it, and then add its name to
+`judges` in `configs/eval.yaml`. `make judges` runs exactly the judges listed there, and features, calibration and the
+main table read the same list. `qwen3b`, `qwen14b` and `llama8b` are written for the judge-size and cross-family
+ablations but their model ids and licences are unverified.
 
 ## Repository structure
 
@@ -224,18 +234,14 @@ tests/       Unit tests and an end-to-end toy test
   reports the flip rate and the first-position preference.
 - **Caching:** every judge output is written to an append-only JSON-lines cache keyed by a SHA-256 of
   (judge name, rendered prompt), so re-runs skip already-scored items and an interrupted run resumes.
-- **Seeds:** every entry point takes `--seed` (default 42); `configs/eval.yaml` pins `seed: 42`, and
-  the bootstrap and the toy generator are seeded from it.
-- **Hours per run (measured estimates):** the CPU dry run of 10 items x 1 judge x 2 prompt variants
-  completes in well under a second. On a T4 with the 4-bit 7B judge, pointwise scoring runs at roughly
-  6-10 items/second in batches of 4, so 1,000 items across two prompt variants take about 4-6 minutes;
-  response generation (300 tokens per response) dominates at roughly 1.5-2 s per item, i.e. about 1 hour
-  per 1,800 items per generator.
-- **Total compute estimate:** for the planned study (2 generators x 2 dialects x 600 prompts = 2,400
-  items, one 7B judge x 2 prompt variants, plus 5 fusion-training seeds on the MARBERT encoder), the
-  budget is approximately 4-6 T4 GPU-hours: about 1 hour for generation, under 1 hour for judging, and
-  2-4 hours for fusion training and reruns. Add the pairwise both-orders pass (about 2x the pointwise
-  time on the pair subset) when reporting position bias.
+- **Seeds:** data, judges and the bootstrap use seed 42 (`--seed`, `configs/eval.yaml`). Judge scores are
+  deterministic (no sampling). The neural model uses seeds 0-4 (`make train_seeds`).
+- **Compute (ESTIMATES, not measurements):** the CPU dry run (mocked model) scores 10 items in well under a second.
+  The GPU figures below were never measured; replace them with the real run times before submission
+  (see `paper/implementation_compute_B.tex`). Assumed T4 with the 4-bit 7B judge: roughly 6-10 items/s in
+  batches of 4 for pointwise scoring; generation about 1.5-2 s per item. For the planned 2,400 items, one 7B judge and
+  two prompt variants, plus 5 fusion seeds, the budget is about 4-6 T4 GPU-hours. Pairwise both-orders judging
+  roughly doubles the cost on the pair subset.
 
 ## Project status
 
@@ -244,7 +250,8 @@ tests/       Unit tests and an end-to-end toy test
 | Metrics, bootstrap, calibration baselines | Implemented, with unit tests |
 | Evaluation pipeline | Implemented, with an end-to-end test on toy data |
 | Response generation | Implemented, not yet run on real models |
-| Judge scoring | Implemented, not yet run on real models |
+| Judge scoring | Implemented and tested with a mocked model; not yet run on a real judge |
+| Features contract and validator | Implemented (`make check_features`), tested |
 | Fusion scorer | Implemented, not yet trained with a real encoder |
 | Dataset and human ratings | Not yet in the repository |
 
