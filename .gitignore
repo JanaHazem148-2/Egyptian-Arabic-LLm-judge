@@ -1,3 +1,32 @@
+<<<<<<< HEAD
 
 __pycache__/
 .pytest_cache/
+=======
+# secrets
+.env
+*.key
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+# large or private files
+data/raw/*
+!data/raw/.gitkeep
+results/judge_cache/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.bin
+wandb/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# toy data (fake) and local outputs
+toy/
+>>>>>>> origin/main

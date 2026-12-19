@@ -1,0 +1,18 @@
+{
+  "random_seed": 42,
+  "input_file": "/mnt/data/notebook_test/data/raw/prompts.jsonl",
+  "raw_records": 200,
+  "complete_parallel_prompts": 200,
+  "expanded_prompt_tasks": 400,
+  "outputs": {
+    "/mnt/data/notebook_test/data/processed/prompts_clean.jsonl": "c26f8af7578be8aa8777b14f0e9aefb45762bf64fd0908f05290b9b7b11509b5",
+    "/mnt/data/notebook_test/data/processed/prompt_tasks.jsonl": "e76c1a55d940b8076e65f508087d01e1b01876fa57c7efda7d0bea2139517261",
+    "/mnt/data/notebook_test/data/processed/preprocessing_quality_report.csv": "41274a1e82aa953cb925281c68b574c6c5787ea5126dcf83990d04e6844bfc42",
+    "/mnt/data/notebook_test/data/processed/incomplete_prompt_pairs_for_review.csv": "9ba94e9594a76c93370eb89c38a04b5cf19bb40ad091d97353cecaa2b7def24c",
+    "/mnt/data/notebook_test/data/raw/native_egyptian_prompt_review.csv": "f946abae0029d3de0ead6053d2090e6aa3d23647909c3e4d7d8b4eca11592a23",
+    "/mnt/data/notebook_test/data/labels/raw_ratings.csv": "0463da040bf8899f30e30d1cb27aa416295d8168a5d4bf1e6bba4dfb3e1e0665",
+    "/mnt/data/notebook_test/docs/annotation_guidelines.md": "8679e49122306ec0da9caa10dc39c7f2b7dcb99da2678d182d2871a64c959e48",
+    "/mnt/data/notebook_test/data/README.md": "5cd80272a6ca1eaefd32211e942c771860f903836f0151772ee2a935949386b1",
+    "/mnt/data/notebook_test/data/provenance_and_consent_checklist.csv": "1f428f0dce7832ef7622a98b2594c139ef46cb9d44eb007ecbc53a273c673168"
+  }
+}

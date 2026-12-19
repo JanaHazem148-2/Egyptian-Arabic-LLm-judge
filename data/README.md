@@ -1,37 +1,46 @@
-# Data documentation — Egyptian Arabic LLM Judge (Role A)
+# Data
 
-## Data schema
-- `data/raw/prompts.jsonl`: one record per parallel prompt with `prompt_id`, `prompt_msa`, `prompt_egy`.
-- `data/processed/prompt_tasks.jsonl`: one record per prompt variety with `prompt_id`, `pair_id`, `dialect`, `prompt`.
-- `data/processed/items.jsonl`: generated model response items; required fields: `item_id`, `pair_id`, `prompt_id`, `dialect`, `prompt`, `response`, `generator`.
-- `data/labels/raw_ratings.csv`: independent human ratings (`item_id`, anonymous `annotator_id`, `score`).
-- `data/labels/labels.jsonl`: aggregated human scores created only after real ratings.
-- `data/splits/split_v1.json`: prompt IDs assigned to train/dev/test (60/20/20), keeping all paired varieties and model outputs together.
+Everything here is produced by role A. Do not commit anything that identifies an annotator.
 
-## Annotation
-Use the 1–5 rubric in `docs/annotation_guidelines.md`. Run a ~20-item pilot with 2–3 annotators, then full annotation with at least two independent ratings per item (three preferred). Obtain a third rating when two ratings differ by 2 or more points. Report mean pairwise quadratic weighted kappa and Spearman correlation only after independent ratings exist.
+## Files
 
-## Generation and licences
-Run the repository response-generation script on a GPU for each approved Arabic-capable open instruct model. Record exact model IDs, versions, model-card URLs, and licences before use or redistribution. Do not assume an example model is approved.
+| File | Written by | Content |
+|---|---|---|
+| `data/raw/prompts.jsonl` | humans (team) | `prompt_id`, `prompt_msa`, `prompt_egy`: each prompt written in both varieties |
+| `data/processed/items.jsonl` | `src/generate/generate_responses.py` | one row per (prompt, generator, variety) |
+| `data/labels/raw_ratings.csv` | annotators | `item_id`, `annotator_id`, `score` (1-5), anonymous annotator ids |
+| `data/labels/labels.jsonl` | `scripts/merge_annotations.py` | `item_id`, `human_score` (mean), `n_annotators` |
+| `data/splits/split_v1.json` | `scripts/make_split.py` | `{"train": [prompt_id...], "dev": [...], "test": [...]}` |
 
-## Consent and privacy
-Explain research purpose, task, expected time, voluntary participation, data retention, and compensation/credit before annotation. Store only anonymous annotator IDs in project data. Keep consent records securely outside the public repository according to institutional rules.
+## Item schema (`items.jsonl`)
 
-## Limitations
-1. Prompt coverage and domain balance depend on the supplied prompt source; counts alone do not establish representativeness.
-2. Machine-generated EGY rewrites require native-speaker review for naturalness and meaning preservation.
-3. Model responses, human ratings, consent, compensation, and model licences remain pending until completed and documented.
-4. Human scores are subjective; report annotator count, agreement, adjudication, and rubric version.
-5. A 60/20/20 prompt-level split reduces paired-prompt leakage but does not guarantee topic or source independence.
-6. Unlabeled-pool size and quality must be measured from actual generated data; do not duplicate examples to reach a target count.
+```json
+{"item_id": "p001_qwen7b_egy", "pair_id": "p001_qwen7b", "prompt_id": "p001",
+ "dialect": "egy", "prompt": "...", "response": "...", "generator": "qwen7b"}
+```
 
-## Extra prompts from AraDiCE (optional)
+- `dialect` is `msa` or `egy`.
+- `reference` (optional) is a human-written reference answer in the item's variety. It is copied from
+  `reference_msa` / `reference_egy` in `prompts.jsonl` and is required by the `ar_ref` and `en_ref` judge prompts.
+- `pair_id` links the MSA and Egyptian versions of the same content (same prompt, same generator).
+- Splits are by `prompt_id`, so both versions of a prompt are always in the same split.
 
-AraDiCE (`QCRI/AraDiCE`) has MSA and Egyptian versions of QA benchmarks. It has no quality ratings, so it supplies prompts, not labels.
-`src/data/aradice.py` loads it with `load_dataset("QCRI/AraDiCE")` and writes `data/raw/prompts_aradice.jsonl`
-(ids start with `A`, so they never collide with `P001`-style ids). The subset and column names were not verified when
-the loader was written; run `python -m src.data.aradice --inspect` first (needs internet), then see the module docstring.
-Generate responses for these prompts with `--prompts data/raw/prompts_aradice.jsonl --out data/processed/unlabeled_items.jsonl`;
-the notebook (section 13) validates that file into `data/processed/unlabeled_pool_clean.jsonl`.
-Keep these prompts out of `prompts.jsonl`, so the labeled set stays the team's own parallel prompts.
-Licence: not yet verified, see `data/provenance_and_consent_checklist.csv`.
+## Rules
+
+- Freeze the schema on Day 10 and the split on Day 15, before anyone looks at test results.
+- The Egyptian text must be reviewed by a native Egyptian speaker. Record who reviewed what (anonymously) in `docs/annotation_guidelines.md`.
+- No API keys, no personal data. Annotators get anonymous ids (`ann1`, `ann2`, ...).
+
+## Sources and licences (fill in; checklist items 8-9)
+
+| Resource | Used for | Licence | Redistribution allowed? |
+|---|---|---|---|
+| TODO generator model 1 | response generation | TODO | TODO |
+| TODO generator model 2 | response generation | TODO | TODO |
+| TODO judge model(s) | judging | TODO | n/a |
+| TODO encoder (e.g. MARBERT) | neural model | TODO | n/a |
+| Our prompts and ratings | all | TODO (choose one) | TODO |
+
+## Consent and pay
+
+TODO: how annotators were recruited, what they were told, how they were paid or credited.

@@ -1,0 +1,16 @@
+seed: 0
+paths:
+  items: data/processed/items.jsonl          # item_id, pair_id, prompt_id, dialect, prompt, response, generator
+  labels: data/labels/labels.jsonl           # item_id, human_score (mean of annotators), n_annotators
+  split: data/splits/split_v1.json           # {"train": [prompt_id...], "dev": [...], "test": [...]}
+  judge_outputs: results/judge_outputs
+  features: results/features.csv
+  predictions: results/predictions
+  tables: results/tables
+judges:                                      # names of files in configs/judges/ (without .yaml)
+  - qwen7b
+prompt_variants: [ar, en]                    # prompt files in configs/prompts/ to run; add ar_ref, en_ref
+                                             # once items.jsonl has a 'reference' field (RQ2)
+bootstrap:
+  n: 1000
+  seed: 0
