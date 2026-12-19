@@ -21,14 +21,26 @@ from src.utils.io import read_jsonl
 COLUMNS = ["item_id", "annotator_id", "score", "flag_for_review", "comment"]
 
 
-def collect(paths, item_ids):
+def load_id_map(paths, explicit=None):
+    """Opaque sheet ids -> real item ids, from --id-map or the id_map.csv next to the sheets."""
+    cand = [Path(explicit)] if explicit else [Path(p).parent / "id_map.csv" for p in paths]
+    for c in cand:
+        if c.exists():
+            m = pd.read_csv(c)
+            return dict(zip(m["sheet_id"], m["item_id"]))
+    return {}
+
+
+def collect(paths, item_ids, id_map=None):
     frames, skipped = [], {}
+    id_map = id_map or {}
     for p in map(Path, paths):
         m = re.search(r"(ann\d+)", p.stem)
         if not m:
             raise SystemExit(f"cannot read an anonymous annotator id (annN) from the file name {p.name}")
         df = pd.read_csv(p, encoding="utf-8-sig")
         df = df.rename(columns={"reason": "comment"})          # some sheets call the comment column "reason"
+        df["item_id"] = df["item_id"].map(lambda i: id_map.get(i, i))
         df["annotator_id"] = m.group(1)
         blank = df["score"].isna() | (df["score"].astype(str).str.strip() == "")
         skipped[m.group(1)] = int(blank.sum())
@@ -53,9 +65,10 @@ def main(argv=None):
     ap.add_argument("--sheets", nargs="+", required=True)
     ap.add_argument("--items", default="data/processed/items.jsonl")
     ap.add_argument("--out", default="data/labels/raw_ratings.csv")
+    ap.add_argument("--id-map", default=None, help="default: id_map.csv next to the sheets")
     args = ap.parse_args(argv)
     ids = [r["item_id"] for r in read_jsonl(args.items)] if Path(args.items).exists() else None
-    r, skipped = collect(args.sheets, ids)
+    r, skipped = collect(args.sheets, ids, load_id_map(args.sheets, args.id_map))
     r.to_csv(args.out, index=False, encoding="utf-8-sig")
     print(f"wrote {len(r)} ratings to {args.out}; unrated rows skipped per annotator: {skipped}")
 
