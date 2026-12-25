@@ -14,7 +14,6 @@ Run once per generator with --append so the file collects all of them.
 """
 import argparse
 from pathlib import Path
-
 from tqdm import tqdm
 
 from src.utils.io import read_jsonl, write_jsonl
